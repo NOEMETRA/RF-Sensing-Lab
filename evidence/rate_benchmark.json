@@ -1,0 +1,180 @@
+[
+  {
+    "source": "iw_wlan0",
+    "duration_s": 5.989,
+    "polls": 150,
+    "achieved_poll_hz": 25.05,
+    "latency_ms": {
+      "min": 2.2,
+      "median": 9.48,
+      "p95": 11.89,
+      "max": 17.23
+    },
+    "fields": {
+      "signal": {
+        "samples": 150,
+        "changes": 4,
+        "effective_hz": 0.668,
+        "median_change_dt_s": 0.0802
+      },
+      "c0": {
+        "samples": 150,
+        "changes": 4,
+        "effective_hz": 0.668,
+        "median_change_dt_s": 0.0802
+      },
+      "c1": {
+        "samples": 149,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "beacon_rx": {
+        "samples": 150,
+        "changes": 58,
+        "effective_hz": 9.685,
+        "median_change_dt_s": 0.1203
+      }
+    }
+  },
+  {
+    "source": "iw_wlan1",
+    "duration_s": 5.99,
+    "polls": 150,
+    "achieved_poll_hz": 25.04,
+    "latency_ms": {
+      "min": 1.7,
+      "median": 8.56,
+      "p95": 12.08,
+      "max": 29.18
+    },
+    "fields": {
+      "signal": {
+        "samples": 150,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "c0": {
+        "samples": 150,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "c1": {
+        "samples": 150,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "ack": {
+        "samples": 150,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "tx_dur": {
+        "samples": 150,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "rx_dur": {
+        "samples": 150,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      }
+    }
+  },
+  {
+    "source": "ethtool_wlan1",
+    "duration_s": 5.96,
+    "polls": 145,
+    "achieved_poll_hz": 24.33,
+    "latency_ms": {
+      "min": 13.58,
+      "median": 32.87,
+      "p95": 50.33,
+      "max": 63.87
+    },
+    "fields": {
+      "rx_packets": {
+        "samples": 145,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "tx_packets": {
+        "samples": 145,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      },
+      "v_tx_mode_vht": {
+        "samples": 145,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      }
+    }
+  },
+  {
+    "source": "zte_mf17a",
+    "duration_s": 5.971,
+    "polls": 120,
+    "achieved_poll_hz": 20.1,
+    "latency_ms": {
+      "min": 10.84,
+      "median": 18.4,
+      "p95": 28.92,
+      "max": 42.83
+    },
+    "fields": {
+      "rssi": {
+        "samples": 120,
+        "changes": 1,
+        "effective_hz": 0.167,
+        "median_change_dt_s": null
+      },
+      "rscp": {
+        "samples": 120,
+        "changes": 1,
+        "effective_hz": 0.167,
+        "median_change_dt_s": null
+      },
+      "ecio": {
+        "samples": 120,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      }
+    }
+  },
+  {
+    "source": "hwmon_thermal",
+    "duration_s": 5.912,
+    "polls": 60,
+    "achieved_poll_hz": 10.15,
+    "latency_ms": {
+      "min": 4.11,
+      "median": 20.82,
+      "p95": 93.01,
+      "max": 101.76
+    },
+    "fields": {
+      "iwlwifi_1": {
+        "samples": 60,
+        "changes": 9,
+        "effective_hz": 1.522,
+        "median_change_dt_s": 0.5009
+      },
+      "mt7925_phy1": {
+        "samples": 60,
+        "changes": 0,
+        "effective_hz": 0.0,
+        "median_change_dt_s": null
+      }
+    }
+  }
+]

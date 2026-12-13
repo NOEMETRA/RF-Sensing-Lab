@@ -1,0 +1,1014 @@
+{
+  "runs": {
+    "run1_AB": {
+      "DYNAMIC_MOVEMENT_over_STATIC_EMPTY": {
+        "wlan0_chain0": 11.375,
+        "wlan0_chain1": 187.826,
+        "wlan1_chain0": 3.3,
+        "wlan1_chain1": 20.046
+      }
+    },
+    "run2_ABC": {
+      "DYNAMIC_MOVEMENT_over_STATIC_EMPTY": {
+        "wlan0_chain0": 12.757,
+        "wlan0_chain1": 2766800.0,
+        "wlan1_chain0": 5.965,
+        "wlan1_chain1": 6.985
+      },
+      "STATIC_OCCUPIED_over_STATIC_EMPTY": {
+        "wlan0_chain0": 1.128,
+        "wlan0_chain1": 65200.0,
+        "wlan1_chain0": 0.675,
+        "wlan1_chain1": 1.174
+      },
+      "DYNAMIC_MOVEMENT_over_STATIC_OCCUPIED": {
+        "wlan0_chain0": 11.308,
+        "wlan0_chain1": 42.436,
+        "wlan1_chain0": 8.83,
+        "wlan1_chain1": 5.95
+      }
+    },
+    "run3_CBA": {
+      "DYNAMIC_MOVEMENT_over_STATIC_EMPTY": {
+        "wlan0_chain0": 16.936,
+        "wlan0_chain1": 9005800.0,
+        "wlan1_chain0": 25.133,
+        "wlan1_chain1": 7.553
+      },
+      "STATIC_OCCUPIED_over_STATIC_EMPTY": {
+        "wlan0_chain0": 1.149,
+        "wlan0_chain1": 128900.0,
+        "wlan1_chain0": 4.775,
+        "wlan1_chain1": 3.128
+      },
+      "DYNAMIC_MOVEMENT_over_STATIC_OCCUPIED": {
+        "wlan0_chain0": 14.743,
+        "wlan0_chain1": 69.867,
+        "wlan1_chain0": 5.263,
+        "wlan1_chain1": 2.415
+      }
+    }
+  },
+  "cusum_recovery": {
+    "run2_ABC_B_to_C": {
+      "wlan0_only": {
+        "order": "STATIC_EMPTY -> DYNAMIC_MOVEMENT -> STATIC_OCCUPIED",
+        "post_dynamic_recovery": {
+          "transition": "DYNAMIC_MOVEMENT -> STATIC_OCCUPIED",
+          "entry_norm_score": 67.4066,
+          "peak_norm_during_dynamic": 183.501,
+          "recovery_to_below_thr_s": 10.6,
+          "post_segment_tail_alarm_rate": 0.0
+        },
+        "segment_scores": {
+          "STATIC_EMPTY": {
+            "alarm_rate": 0.0,
+            "norm_mean": 0.0026,
+            "norm_max": 0.1991
+          },
+          "DYNAMIC_MOVEMENT": {
+            "alarm_rate": 0.5267,
+            "norm_mean": 10.3999,
+            "norm_max": 183.501
+          },
+          "STATIC_OCCUPIED": {
+            "alarm_rate": 0.1767,
+            "norm_mean": 2.8347,
+            "norm_max": 67.4066
+          }
+        }
+      },
+      "wlan1_only": {
+        "order": "STATIC_EMPTY -> DYNAMIC_MOVEMENT -> STATIC_OCCUPIED",
+        "post_dynamic_recovery": {
+          "transition": "DYNAMIC_MOVEMENT -> STATIC_OCCUPIED",
+          "entry_norm_score": 0.7656,
+          "peak_norm_during_dynamic": 2.811,
+          "recovery_to_below_thr_s": 0.0,
+          "post_segment_tail_alarm_rate": 0.0
+        },
+        "segment_scores": {
+          "STATIC_EMPTY": {
+            "alarm_rate": 0.0,
+            "norm_mean": 0.0597,
+            "norm_max": 0.8429
+          },
+          "DYNAMIC_MOVEMENT": {
+            "alarm_rate": 0.29,
+            "norm_mean": 0.7755,
+            "norm_max": 2.811
+          },
+          "STATIC_OCCUPIED": {
+            "alarm_rate": 0.0,
+            "norm_mean": 0.034,
+            "norm_max": 0.7656
+          }
+        }
+      },
+      "wifi_only": {
+        "order": "STATIC_EMPTY -> DYNAMIC_MOVEMENT -> STATIC_OCCUPIED",
+        "post_dynamic_recovery": {
+          "transition": "DYNAMIC_MOVEMENT -> STATIC_OCCUPIED",
+          "entry_norm_score": 49.2669,
+          "peak_norm_during_dynamic": 132.9728,
+          "recovery_to_below_thr_s": 9.2,
+          "post_segment_tail_alarm_rate": 0.0
+        },
+        "segment_scores": {
+          "STATIC_EMPTY": {
+            "alarm_rate": 0.0,
+            "norm_mean": 0.026,
+            "norm_max": 0.5489
+          },
+          "DYNAMIC_MOVEMENT": {
+            "alarm_rate": 0.59,
+            "norm_mean": 7.8536,
+            "norm_max": 132.9728
+          },
+          "STATIC_OCCUPIED": {
+            "alarm_rate": 0.1533,
+            "norm_mean": 2.0235,
+            "norm_max": 49.2669
+          }
+        }
+      }
+    },
+    "run3_CBA_B_to_A": {
+      "wlan0_only": {
+        "order": "STATIC_OCCUPIED -> DYNAMIC_MOVEMENT -> STATIC_EMPTY",
+        "post_dynamic_recovery": {
+          "transition": "DYNAMIC_MOVEMENT -> STATIC_EMPTY",
+          "entry_norm_score": 62.724,
+          "peak_norm_during_dynamic": 60.5426,
+          "recovery_to_below_thr_s": 8.6,
+          "post_segment_tail_alarm_rate": 0.0
+        },
+        "segment_scores": {
+          "STATIC_OCCUPIED": {
+            "alarm_rate": 0.0667,
+            "norm_mean": 0.1733,
+            "norm_max": 2.91
+          },
+          "DYNAMIC_MOVEMENT": {
+            "alarm_rate": 0.7967,
+            "norm_mean": 9.7271,
+            "norm_max": 60.5426
+          },
+          "STATIC_EMPTY": {
+            "alarm_rate": 0.1433,
+            "norm_mean": 2.4628,
+            "norm_max": 62.724
+          }
+        }
+      },
+      "wlan1_only": {
+        "order": "STATIC_OCCUPIED -> DYNAMIC_MOVEMENT -> STATIC_EMPTY",
+        "post_dynamic_recovery": {
+          "transition": "DYNAMIC_MOVEMENT -> STATIC_EMPTY",
+          "entry_norm_score": 0.096,
+          "peak_norm_during_dynamic": 1.4844,
+          "recovery_to_below_thr_s": 0.0,
+          "post_segment_tail_alarm_rate": 0.0
+        },
+        "segment_scores": {
+          "STATIC_OCCUPIED": {
+            "alarm_rate": 0.1133,
+            "norm_mean": 0.6662,
+            "norm_max": 4.0809
+          },
+          "DYNAMIC_MOVEMENT": {
+            "alarm_rate": 0.1133,
+            "norm_mean": 0.3997,
+            "norm_max": 1.4844
+          },
+          "STATIC_EMPTY": {
+            "alarm_rate": 0.03,
+            "norm_mean": 0.0657,
+            "norm_max": 1.4118
+          }
+        }
+      },
+      "wifi_only": {
+        "order": "STATIC_OCCUPIED -> DYNAMIC_MOVEMENT -> STATIC_EMPTY",
+        "post_dynamic_recovery": {
+          "transition": "DYNAMIC_MOVEMENT -> STATIC_EMPTY",
+          "entry_norm_score": 45.49,
+          "peak_norm_during_dynamic": 43.9973,
+          "recovery_to_below_thr_s": 7.8,
+          "post_segment_tail_alarm_rate": 0.0
+        },
+        "segment_scores": {
+          "STATIC_OCCUPIED": {
+            "alarm_rate": 0.17,
+            "norm_mean": 0.611,
+            "norm_max": 3.6516
+          },
+          "DYNAMIC_MOVEMENT": {
+            "alarm_rate": 0.8233,
+            "norm_mean": 7.1211,
+            "norm_max": 43.9973
+          },
+          "STATIC_EMPTY": {
+            "alarm_rate": 0.15,
+            "norm_mean": 1.8296,
+            "norm_max": 45.49
+          }
+        }
+      }
+    }
+  },
+  "blind_detector_sample_rates": {
+    "wlan0_only": {
+      "run1_AB": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0067,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0067,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.01,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.01,
+            "episodes": 3,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.4867,
+            "episodes": 14,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.7367,
+            "episodes": 14,
+            "sess_ge10": true
+          },
+          "EWMA": {
+            "sample_rate": 0.5733,
+            "episodes": 8,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.95,
+            "episodes": 3,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.6067,
+            "episodes": 17,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.2067,
+            "episodes": 14,
+            "sess_ge10": true
+          }
+        }
+      },
+      "run2_ABC": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.1967,
+            "episodes": 9,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.24,
+            "episodes": 10,
+            "sess_ge10": true
+          },
+          "EWMA": {
+            "sample_rate": 0.26,
+            "episodes": 5,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.49,
+            "episodes": 4,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.3667,
+            "episodes": 16,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0867,
+            "episodes": 10,
+            "sess_ge10": false
+          }
+        },
+        "STATIC_OCCUPIED": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          }
+        }
+      },
+      "run3_CBA": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.3,
+            "episodes": 11,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.5033,
+            "episodes": 9,
+            "sess_ge10": true
+          },
+          "EWMA": {
+            "sample_rate": 0.4,
+            "episodes": 5,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.6467,
+            "episodes": 2,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.4267,
+            "episodes": 21,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.16,
+            "episodes": 10,
+            "sess_ge10": true
+          }
+        },
+        "STATIC_OCCUPIED": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0367,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0133,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.04,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0667,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0333,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          }
+        }
+      }
+    },
+    "wlan1_only": {
+      "run1_AB": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.01,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0067,
+            "episodes": 2,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.16,
+            "episodes": 8,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.3233,
+            "episodes": 9,
+            "sess_ge10": true
+          },
+          "EWMA": {
+            "sample_rate": 0.1967,
+            "episodes": 4,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.4067,
+            "episodes": 4,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.2167,
+            "episodes": 13,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.14,
+            "episodes": 11,
+            "sess_ge10": true
+          }
+        }
+      },
+      "run2_ABC": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.01,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.01,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.03,
+            "episodes": 3,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0067,
+            "episodes": 2,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.1667,
+            "episodes": 20,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0833,
+            "episodes": 10,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.1433,
+            "episodes": 6,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.29,
+            "episodes": 7,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.2767,
+            "episodes": 22,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.17,
+            "episodes": 23,
+            "sess_ge10": true
+          }
+        },
+        "STATIC_OCCUPIED": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0333,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          }
+        }
+      },
+      "run3_CBA": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0333,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0133,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.03,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.03,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0333,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.08,
+            "episodes": 10,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0333,
+            "episodes": 6,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.07,
+            "episodes": 4,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.1133,
+            "episodes": 3,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.1633,
+            "episodes": 11,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.06,
+            "episodes": 8,
+            "sess_ge10": false
+          }
+        },
+        "STATIC_OCCUPIED": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0333,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.04,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0467,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.1133,
+            "episodes": 1,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.6533,
+            "episodes": 43,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          }
+        }
+      }
+    },
+    "wifi_only": {
+      "run1_AB": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0067,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.01,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0067,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.01,
+            "episodes": 3,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.01,
+            "episodes": 3,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.47,
+            "episodes": 12,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.7467,
+            "episodes": 12,
+            "sess_ge10": true
+          },
+          "EWMA": {
+            "sample_rate": 0.5667,
+            "episodes": 7,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.9233,
+            "episodes": 2,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.57,
+            "episodes": 19,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.3133,
+            "episodes": 23,
+            "sess_ge10": true
+          }
+        }
+      },
+      "run2_ABC": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0133,
+            "episodes": 3,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.1867,
+            "episodes": 9,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.2367,
+            "episodes": 9,
+            "sess_ge10": true
+          },
+          "EWMA": {
+            "sample_rate": 0.3333,
+            "episodes": 8,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.5467,
+            "episodes": 5,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.4133,
+            "episodes": 17,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.2033,
+            "episodes": 20,
+            "sess_ge10": true
+          }
+        },
+        "STATIC_OCCUPIED": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.03,
+            "episodes": 7,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          }
+        }
+      },
+      "run3_CBA": {
+        "STATIC_EMPTY": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0033,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.0067,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0267,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.02,
+            "episodes": 1,
+            "sess_ge10": false
+          },
+          "PCA": {
+            "sample_rate": 0.0467,
+            "episodes": 3,
+            "sess_ge10": false
+          },
+          "IsolationForest": {
+            "sample_rate": 0.0,
+            "episodes": 0,
+            "sess_ge10": false
+          }
+        },
+        "DYNAMIC_MOVEMENT": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.27,
+            "episodes": 8,
+            "sess_ge10": true
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.4533,
+            "episodes": 8,
+            "sess_ge10": true
+          },
+          "EWMA": {
+            "sample_rate": 0.4033,
+            "episodes": 6,
+            "sess_ge10": true
+          },
+          "CUSUM": {
+            "sample_rate": 0.67,
+            "episodes": 4,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.3967,
+            "episodes": 18,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.1533,
+            "episodes": 8,
+            "sess_ge10": true
+          }
+        },
+        "STATIC_OCCUPIED": {
+          "AdaptiveZ_static": {
+            "sample_rate": 0.0433,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "AdaptiveZ_rolling": {
+            "sample_rate": 0.04,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "EWMA": {
+            "sample_rate": 0.0867,
+            "episodes": 2,
+            "sess_ge10": false
+          },
+          "CUSUM": {
+            "sample_rate": 0.17,
+            "episodes": 2,
+            "sess_ge10": true
+          },
+          "PCA": {
+            "sample_rate": 0.1533,
+            "episodes": 20,
+            "sess_ge10": true
+          },
+          "IsolationForest": {
+            "sample_rate": 0.01,
+            "episodes": 2,
+            "sess_ge10": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2412 @@
+{
+  "calibration_source": "reference_STATIC_EMPTY_no_recalibration",
+  "detector_feature_modes": [
+    "wlan0_only",
+    "wlan1_only",
+    "wifi_only"
+  ],
+  "excluded_from_fast_detector": [
+    "zte_cellular_metrics",
+    "iw_survey_dump"
+  ],
+  "acquisition_order": [
+    "STATIC_EMPTY",
+    "DYNAMIC_MOVEMENT",
+    "STATIC_OCCUPIED"
+  ],
+  "dataset_summaries": {
+    "STATIC_EMPTY": {
+      "samples": 300,
+      "duration_s": 59.8,
+      "wlan0_signal_dbm": {
+        "n": 300,
+        "mean": -44.3967,
+        "var": 0.686,
+        "std": 0.8282,
+        "min": -45.0,
+        "max": -42.0
+      },
+      "wlan0_chain0_dbm": {
+        "n": 300,
+        "mean": -44.4133,
+        "var": 0.7025,
+        "std": 0.8381,
+        "min": -46.0,
+        "max": -42.0
+      },
+      "wlan0_chain1_dbm": {
+        "n": 200,
+        "mean": -44.995,
+        "var": 0.035,
+        "std": 0.187,
+        "min": -46.0,
+        "max": -44.0
+      },
+      "wlan0_chain_diff_db": {
+        "n": 200,
+        "mean": 0.1,
+        "var": 0.16,
+        "std": 0.4,
+        "min": -1.0,
+        "max": 2.0
+      },
+      "wlan0_sig_abs_dt_db_s": {
+        "n": 299,
+        "mean": 2.3413,
+        "var": 14.7553,
+        "std": 3.8413,
+        "min": 0.0,
+        "max": 15.015
+      },
+      "wlan0_c0_c1_corr": -0.0875,
+      "wlan0_tx_mcs": {
+        "n": 300,
+        "mean": 8.5933,
+        "var": 0.2413,
+        "std": 0.4912,
+        "min": 8.0,
+        "max": 9.0
+      },
+      "wlan0_rx_mcs": {
+        "n": 293,
+        "mean": 9.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 9.0,
+        "max": 9.0
+      },
+      "wlan0_tx_nss": {
+        "n": 300,
+        "mean": 2.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "wlan0_rx_nss": {
+        "n": 293,
+        "mean": 1.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "wlan0_tx_retries": {
+        "delta": 42.0,
+        "rate_per_s": 0.702339
+      },
+      "wlan0_beacon_rx": {
+        "delta": 582.0,
+        "rate_per_s": 9.732409
+      },
+      "wlan1_signal_dbm": {
+        "n": 300,
+        "mean": -54.18,
+        "var": 0.6009,
+        "std": 0.7752,
+        "min": -58.0,
+        "max": -49.0
+      },
+      "wlan1_chain0_dbm": {
+        "n": 300,
+        "mean": -55.9533,
+        "var": 0.8578,
+        "std": 0.9262,
+        "min": -60.0,
+        "max": -49.0
+      },
+      "wlan1_chain1_dbm": {
+        "n": 300,
+        "mean": -58.0733,
+        "var": 0.628,
+        "std": 0.7924,
+        "min": -61.0,
+        "max": -54.0
+      },
+      "wlan1_chain_diff_db": {
+        "n": 300,
+        "mean": 2.12,
+        "var": 0.7323,
+        "std": 0.8557,
+        "min": -2.0,
+        "max": 10.0
+      },
+      "wlan1_sig_abs_dt_db_s": {
+        "n": 299,
+        "mean": 2.5418,
+        "var": 16.2813,
+        "std": 4.035,
+        "min": 0.0,
+        "max": 35.0
+      },
+      "wlan1_c0_c1_corr": 0.5133,
+      "wlan1_ack_signal_dbm": {
+        "n": 300,
+        "mean": -54.21,
+        "var": 3.8326,
+        "std": 1.9577,
+        "min": -58.0,
+        "max": -49.0
+      },
+      "wlan1_ack_abs_dt_db_s": {
+        "n": 299,
+        "mean": 6.8562,
+        "var": 127.5739,
+        "std": 11.2949,
+        "min": 0.0,
+        "max": 40.0
+      },
+      "wlan1_tx_mcs": {
+        "n": 300,
+        "mean": 6.7867,
+        "var": 0.7745,
+        "std": 0.8801,
+        "min": 3.0,
+        "max": 7.0
+      },
+      "wlan1_rx_mcs": {
+        "n": 299,
+        "mean": 8.6421,
+        "var": 0.2499,
+        "std": 0.4999,
+        "min": 7.0,
+        "max": 9.0
+      },
+      "wlan1_tx_nss": {
+        "n": 300,
+        "mean": 2.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "wlan1_rx_nss": {
+        "n": 299,
+        "mean": 2.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "wlan1_tx_retries": {
+        "delta": 0.0,
+        "rate_per_s": 0.0
+      },
+      "wlan1_tx_airtime_s": {
+        "delta": 0.449918,
+        "rate_per_s": 0.007524
+      },
+      "wlan1_rx_airtime_s": {
+        "delta": 0.773229,
+        "rate_per_s": 0.01293
+      },
+      "zte_rssi_dbm": {
+        "n": 300,
+        "mean": -78.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": -78.0,
+        "max": -78.0
+      },
+      "zte_rscp_dbm": {
+        "n": 300,
+        "mean": -75.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": -75.0,
+        "max": -75.0
+      },
+      "zte_ecio_db": {
+        "n": 300,
+        "mean": 3.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 3.0,
+        "max": 3.0
+      },
+      "temp_iwlwifi_c": {
+        "n": 300,
+        "mean": 39.8667,
+        "var": 2.2822,
+        "std": 1.5107,
+        "min": 37.0,
+        "max": 42.0
+      },
+      "temp_mt7925_c": {
+        "n": 300,
+        "mean": 42.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 42.0,
+        "max": 42.0
+      }
+    },
+    "DYNAMIC_MOVEMENT": {
+      "samples": 300,
+      "duration_s": 59.8,
+      "wlan0_signal_dbm": {
+        "n": 300,
+        "mean": -44.9467,
+        "var": 6.4505,
+        "std": 2.5398,
+        "min": -53.0,
+        "max": -26.0
+      },
+      "wlan0_chain0_dbm": {
+        "n": 300,
+        "mean": -45.2567,
+        "var": 7.9908,
+        "std": 2.8268,
+        "min": -53.0,
+        "max": -26.0
+      },
+      "wlan0_chain1_dbm": {
+        "n": 233,
+        "mean": -46.0343,
+        "var": 6.5739,
+        "std": 2.564,
+        "min": -56.0,
+        "max": -44.0
+      },
+      "wlan0_chain_diff_db": {
+        "n": 233,
+        "mean": 0.4979,
+        "var": 4.5676,
+        "std": 2.1372,
+        "min": -4.0,
+        "max": 9.0
+      },
+      "wlan0_sig_abs_dt_db_s": {
+        "n": 299,
+        "mean": 4.8157,
+        "var": 99.0029,
+        "std": 9.95,
+        "min": 0.0,
+        "max": 94.9525
+      },
+      "wlan0_c0_c1_corr": 0.6049,
+      "wlan0_tx_mcs": {
+        "n": 300,
+        "mean": 8.59,
+        "var": 0.2419,
+        "std": 0.4918,
+        "min": 8.0,
+        "max": 9.0
+      },
+      "wlan0_rx_mcs": {
+        "n": 298,
+        "mean": 8.2148,
+        "var": 0.4103,
+        "std": 0.6405,
+        "min": 5.0,
+        "max": 9.0
+      },
+      "wlan0_tx_nss": {
+        "n": 300,
+        "mean": 2.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "wlan0_rx_nss": {
+        "n": 298,
+        "mean": 1.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "wlan0_tx_retries": {
+        "delta": 55.0,
+        "rate_per_s": 0.919729
+      },
+      "wlan0_beacon_rx": {
+        "delta": 578.0,
+        "rate_per_s": 9.66552
+      },
+      "wlan1_signal_dbm": {
+        "n": 300,
+        "mean": -53.8133,
+        "var": 2.2118,
+        "std": 1.4872,
+        "min": -64.0,
+        "max": -49.0
+      },
+      "wlan1_chain0_dbm": {
+        "n": 300,
+        "mean": -55.73,
+        "var": 2.8304,
+        "std": 1.6824,
+        "min": -64.0,
+        "max": -51.0
+      },
+      "wlan1_chain1_dbm": {
+        "n": 300,
+        "mean": -57.7333,
+        "var": 12.5889,
+        "std": 3.5481,
+        "min": -93.0,
+        "max": -52.0
+      },
+      "wlan1_chain_diff_db": {
+        "n": 300,
+        "mean": 2.0033,
+        "var": 9.8167,
+        "std": 3.1332,
+        "min": -4.0,
+        "max": 29.0
+      },
+      "wlan1_sig_abs_dt_db_s": {
+        "n": 299,
+        "mean": 4.8498,
+        "var": 40.5275,
+        "std": 6.3661,
+        "min": 0.0,
+        "max": 50.025
+      },
+      "wlan1_c0_c1_corr": 0.4693,
+      "wlan1_ack_signal_dbm": {
+        "n": 300,
+        "mean": -54.2533,
+        "var": 7.9425,
+        "std": 2.8182,
+        "min": -61.0,
+        "max": -48.0
+      },
+      "wlan1_ack_abs_dt_db_s": {
+        "n": 299,
+        "mean": 13.7962,
+        "var": 158.078,
+        "std": 12.5729,
+        "min": 0.0,
+        "max": 50.0
+      },
+      "wlan1_tx_mcs": {
+        "n": 300,
+        "mean": 6.7967,
+        "var": 0.602,
+        "std": 0.7759,
+        "min": 3.0,
+        "max": 7.0
+      },
+      "wlan1_rx_mcs": {
+        "n": 300,
+        "mean": 7.7967,
+        "var": 0.782,
+        "std": 0.8843,
+        "min": 5.0,
+        "max": 9.0
+      },
+      "wlan1_tx_nss": {
+        "n": 300,
+        "mean": 2.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "wlan1_rx_nss": {
+        "n": 300,
+        "mean": 2.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 2.0,
+        "max": 2.0
+      },
+      "wlan1_tx_retries": {
+        "delta": 0.0,
+        "rate_per_s": 0.0
+      },
+      "wlan1_tx_airtime_s": {
+        "delta": 0.438961,
+        "rate_per_s": 0.00734
+      },
+      "wlan1_rx_airtime_s": {
+        "delta": 0.730488,
+        "rate_per_s": 0.012215
+      },
+      "zte_rssi_dbm": {
+        "n": 300,
+        "mean": -79.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": -79.0,
+        "max": -79.0
+      },
+      "zte_rscp_dbm": {
+        "n": 300,
+        "mean": -75.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": -75.0,
+        "max": -75.0
+      },
+      "zte_ecio_db": {
+        "n": 300,
+        "mean": 4.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 4.0,
+        "max": 4.0
+      },
+      "temp_iwlwifi_c": {
+        "n": 300,
+        "mean": 39.9333,
+        "var": 2.4956,
+        "std": 1.5797,
+        "min": 37.0,
+        "max": 43.0
+      },
+      "temp_mt7925_c": {
+        "n": 300,
+        "mean": 42.0,
+        "var": 0.0,
+        "std": 0.0,
+        "min": 42.0,
+        "max": 42.0
+      }
+    }
+  },
+  "per_chain_mimo_analysis": {
+    "STATIC_EMPTY": {
+      "wlan0_chain0": {
+        "n_total": 300,
+        "n_present": 300,
+        "n_missing": 0,
+        "missing_rate": 0.0,
+        "mean": -44.4133,
+        "var": 0.7025,
+        "std": 0.8381,
+        "median": -45.0,
+        "iqr": 1.0,
+        "min": -46.0,
+        "max": -42.0,
+        "outlier_count": 0,
+        "outlier_rate": 0.0,
+        "outlier_values": []
+      },
+      "wlan0_chain1": {
+        "n_total": 300,
+        "n_present": 200,
+        "n_missing": 100,
+        "missing_rate": 0.3333,
+        "mean": -44.995,
+        "var": 0.035,
+        "std": 0.187,
+        "median": -45.0,
+        "iqr": 0.0,
+        "min": -46.0,
+        "max": -44.0,
+        "outlier_count": 0,
+        "outlier_rate": 0.0,
+        "outlier_values": []
+      },
+      "wlan1_chain0": {
+        "n_total": 300,
+        "n_present": 300,
+        "n_missing": 0,
+        "missing_rate": 0.0,
+        "mean": -55.9533,
+        "var": 0.8578,
+        "std": 0.9262,
+        "median": -56.0,
+        "iqr": 1.0,
+        "min": -60.0,
+        "max": -49.0,
+        "outlier_count": 3,
+        "outlier_rate": 0.01,
+        "outlier_values": [
+          -60.0,
+          -60.0,
+          -49.0
+        ]
+      },
+      "wlan1_chain1": {
+        "n_total": 300,
+        "n_present": 300,
+        "n_missing": 0,
+        "missing_rate": 0.0,
+        "mean": -58.0733,
+        "var": 0.628,
+        "std": 0.7924,
+        "median": -58.0,
+        "iqr": 0.0,
+        "min": -61.0,
+        "max": -54.0,
+        "outlier_count": 1,
+        "outlier_rate": 0.0033,
+        "outlier_values": [
+          -54.0
+        ]
+      }
+    },
+    "DYNAMIC_MOVEMENT": {
+      "wlan0_chain0": {
+        "n_total": 300,
+        "n_present": 300,
+        "n_missing": 0,
+        "missing_rate": 0.0,
+        "mean": -45.2567,
+        "var": 7.9908,
+        "std": 2.8268,
+        "median": -45.0,
+        "iqr": 1.25,
+        "min": -53.0,
+        "max": -26.0,
+        "outlier_count": 23,
+        "outlier_rate": 0.0767,
+        "outlier_values": [
+          -52.0,
+          -51.0,
+          -51.0,
+          -53.0,
+          -52.0,
+          -52.0,
+          -51.0,
+          -52.0,
+          -52.0,
+          -52.0,
+          -52.0,
+          -52.0,
+          -52.0,
+          -53.0,
+          -52.0,
+          -52.0,
+          -52.0,
+          -52.0,
+          -26.0,
+          -26.0
+        ]
+      },
+      "wlan0_chain1": {
+        "n_total": 300,
+        "n_present": 233,
+        "n_missing": 67,
+        "missing_rate": 0.2233,
+        "mean": -46.0343,
+        "var": 6.5739,
+        "std": 2.564,
+        "median": -45.0,
+        "iqr": 1.0,
+        "min": -56.0,
+        "max": -44.0,
+        "outlier_count": 29,
+        "outlier_rate": 0.1245,
+        "outlier_values": [
+          -53.0,
+          -53.0,
+          -51.0,
+          -51.0,
+          -51.0,
+          -51.0,
+          -51.0,
+          -51.0,
+          -49.0,
+          -52.0,
+          -50.0,
+          -50.0,
+          -54.0,
+          -54.0,
+          -54.0,
+          -54.0,
+          -52.0,
+          -52.0,
+          -52.0,
+          -50.0
+        ]
+      },
+      "wlan1_chain0": {
+        "n_total": 300,
+        "n_present": 300,
+        "n_missing": 0,
+        "missing_rate": 0.0,
+        "mean": -55.73,
+        "var": 2.8304,
+        "std": 1.6824,
+        "median": -56.0,
+        "iqr": 1.0,
+        "min": -64.0,
+        "max": -51.0,
+        "outlier_count": 2,
+        "outlier_rate": 0.0067,
+        "outlier_values": [
+          -64.0,
+          -62.0
+        ]
+      },
+      "wlan1_chain1": {
+        "n_total": 300,
+        "n_present": 300,
+        "n_missing": 0,
+        "missing_rate": 0.0,
+        "mean": -57.7333,
+        "var": 12.5889,
+        "std": 3.5481,
+        "median": -57.0,
+        "iqr": 1.0,
+        "min": -93.0,
+        "max": -52.0,
+        "outlier_count": 3,
+        "outlier_rate": 0.01,
+        "outlier_values": [
+          -89.0,
+          -89.0,
+          -93.0
+        ]
+      }
+    }
+  },
+  "variance_ratios": {
+    "DYNAMIC_MOVEMENT_over_STATIC_EMPTY": {
+      "wlan0_chain0": 11.375,
+      "wlan0_chain1": 187.826,
+      "wlan1_chain0": 3.3,
+      "wlan1_chain1": 20.046
+    }
+  },
+  "detector_evaluation": {
+    "wlan0_only": {
+      "STATIC_EMPTY": {
+        "AdaptiveZ_static": {
+          "threshold": 2.6943,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.3095,
+            "norm_p95": 0.6314,
+            "norm_max": 1.299
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 57.8
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.6485,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.2939,
+            "norm_p95": 0.613,
+            "norm_max": 1.2915
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 55.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "EWMA": {
+          "threshold": 1.5819,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.3376,
+            "norm_p95": 0.5777,
+            "norm_max": 1.0183
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.4,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 59.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "CUSUM": {
+          "threshold": 6.3584,
+          "per_sample": {
+            "n": 300,
+            "alarms": 3,
+            "alarm_rate": 0.01,
+            "norm_mean": 0.052,
+            "norm_p95": 0.4835,
+            "norm_max": 1.2416
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.6,
+            "episode_dur_max_s": 0.6,
+            "first_trigger_s": 59.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "PCA": {
+          "threshold": 20.025,
+          "per_sample": {
+            "n": 300,
+            "alarms": 3,
+            "alarm_rate": 0.01,
+            "norm_mean": 0.1143,
+            "norm_p95": 0.4079,
+            "norm_max": 1.444
+          },
+          "per_episode": {
+            "episode_count": 3,
+            "episodes_per_min": 3.01,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 55.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6735,
+          "per_sample": {
+            "n": 300,
+            "alarms": 1,
+            "alarm_rate": 0.0033,
+            "norm_mean": 0.6155,
+            "norm_p95": 0.8367,
+            "norm_max": 1.0267
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 59.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        }
+      },
+      "DYNAMIC_MOVEMENT": {
+        "AdaptiveZ_static": {
+          "threshold": 2.6943,
+          "per_sample": {
+            "n": 300,
+            "alarms": 146,
+            "alarm_rate": 0.4867,
+            "norm_mean": 2.6223,
+            "norm_p95": 8.6674,
+            "norm_max": 22.4834
+          },
+          "per_episode": {
+            "episode_count": 14,
+            "episodes_per_min": 14.047,
+            "episode_dur_mean_s": 2.086,
+            "episode_dur_max_s": 9.2,
+            "first_trigger_s": 0.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.6485,
+          "per_sample": {
+            "n": 300,
+            "alarms": 221,
+            "alarm_rate": 0.7367,
+            "norm_mean": 2.6676,
+            "norm_p95": 8.4505,
+            "norm_max": 20.3367
+          },
+          "per_episode": {
+            "episode_count": 14,
+            "episodes_per_min": 14.047,
+            "episode_dur_mean_s": 3.157,
+            "episode_dur_max_s": 16.6,
+            "first_trigger_s": 0.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "EWMA": {
+          "threshold": 1.5819,
+          "per_sample": {
+            "n": 300,
+            "alarms": 172,
+            "alarm_rate": 0.5733,
+            "norm_mean": 3.8816,
+            "norm_p95": 13.9868,
+            "norm_max": 33.5945
+          },
+          "per_episode": {
+            "episode_count": 8,
+            "episodes_per_min": 8.027,
+            "episode_dur_mean_s": 4.3,
+            "episode_dur_max_s": 10.6,
+            "first_trigger_s": 0.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 6.3584,
+          "per_sample": {
+            "n": 300,
+            "alarms": 285,
+            "alarm_rate": 0.95,
+            "norm_mean": 11.5581,
+            "norm_p95": 51.0954,
+            "norm_max": 68.4366
+          },
+          "per_episode": {
+            "episode_count": 3,
+            "episodes_per_min": 3.01,
+            "episode_dur_mean_s": 19.0,
+            "episode_dur_max_s": 24.6,
+            "first_trigger_s": 0.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 20.025,
+          "per_sample": {
+            "n": 300,
+            "alarms": 182,
+            "alarm_rate": 0.6067,
+            "norm_mean": 43.5295,
+            "norm_p95": 290.1302,
+            "norm_max": 458.9471
+          },
+          "per_episode": {
+            "episode_count": 17,
+            "episodes_per_min": 17.057,
+            "episode_dur_mean_s": 2.141,
+            "episode_dur_max_s": 9.4,
+            "first_trigger_s": 0.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6735,
+          "per_sample": {
+            "n": 300,
+            "alarms": 62,
+            "alarm_rate": 0.2067,
+            "norm_mean": 0.8577,
+            "norm_p95": 1.0919,
+            "norm_max": 1.1486
+          },
+          "per_episode": {
+            "episode_count": 14,
+            "episodes_per_min": 14.047,
+            "episode_dur_mean_s": 0.886,
+            "episode_dur_max_s": 2.2,
+            "first_trigger_s": 6.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        }
+      }
+    },
+    "wlan1_only": {
+      "STATIC_EMPTY": {
+        "AdaptiveZ_static": {
+          "threshold": 2.272,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.3683,
+            "norm_p95": 0.7449,
+            "norm_max": 1.9727
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.4,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 53.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.213,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.366,
+            "norm_p95": 0.725,
+            "norm_max": 2.0395
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.4,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 53.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "EWMA": {
+          "threshold": 1.7178,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.273,
+            "norm_p95": 0.5308,
+            "norm_max": 1.0313
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.4,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 55.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "CUSUM": {
+          "threshold": 7.7348,
+          "per_sample": {
+            "n": 300,
+            "alarms": 1,
+            "alarm_rate": 0.0033,
+            "norm_mean": 0.0716,
+            "norm_p95": 0.5652,
+            "norm_max": 1.0284
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 55.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "PCA": {
+          "threshold": 8.2972,
+          "per_sample": {
+            "n": 300,
+            "alarms": 3,
+            "alarm_rate": 0.01,
+            "norm_mean": 0.2028,
+            "norm_p95": 0.5687,
+            "norm_max": 2.4259
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 0.3,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 23.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6292,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.6608,
+            "norm_p95": 0.8949,
+            "norm_max": 1.2004
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 18.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        }
+      },
+      "DYNAMIC_MOVEMENT": {
+        "AdaptiveZ_static": {
+          "threshold": 2.272,
+          "per_sample": {
+            "n": 300,
+            "alarms": 48,
+            "alarm_rate": 0.16,
+            "norm_mean": 2.3781,
+            "norm_p95": 2.0129,
+            "norm_max": 49.7468
+          },
+          "per_episode": {
+            "episode_count": 8,
+            "episodes_per_min": 8.027,
+            "episode_dur_mean_s": 1.2,
+            "episode_dur_max_s": 2.8,
+            "first_trigger_s": 0.8
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.213,
+          "per_sample": {
+            "n": 300,
+            "alarms": 97,
+            "alarm_rate": 0.3233,
+            "norm_mean": 3.0697,
+            "norm_p95": 16.6775,
+            "norm_max": 45.093
+          },
+          "per_episode": {
+            "episode_count": 9,
+            "episodes_per_min": 9.03,
+            "episode_dur_mean_s": 2.156,
+            "episode_dur_max_s": 15.2,
+            "first_trigger_s": 0.8
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "EWMA": {
+          "threshold": 1.7178,
+          "per_sample": {
+            "n": 300,
+            "alarms": 59,
+            "alarm_rate": 0.1967,
+            "norm_mean": 2.8798,
+            "norm_p95": 14.8547,
+            "norm_max": 57.1767
+          },
+          "per_episode": {
+            "episode_count": 4,
+            "episodes_per_min": 4.013,
+            "episode_dur_mean_s": 2.95,
+            "episode_dur_max_s": 5.4,
+            "first_trigger_s": 1.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 7.7348,
+          "per_sample": {
+            "n": 300,
+            "alarms": 122,
+            "alarm_rate": 0.4067,
+            "norm_mean": 6.8629,
+            "norm_p95": 51.73,
+            "norm_max": 95.0413
+          },
+          "per_episode": {
+            "episode_count": 4,
+            "episodes_per_min": 4.013,
+            "episode_dur_mean_s": 6.1,
+            "episode_dur_max_s": 15.0,
+            "first_trigger_s": 1.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 8.2972,
+          "per_sample": {
+            "n": 300,
+            "alarms": 65,
+            "alarm_rate": 0.2167,
+            "norm_mean": 323.1664,
+            "norm_p95": 7.3659,
+            "norm_max": 11377.8938
+          },
+          "per_episode": {
+            "episode_count": 13,
+            "episodes_per_min": 13.043,
+            "episode_dur_mean_s": 1.0,
+            "episode_dur_max_s": 3.2,
+            "first_trigger_s": 0.8
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6292,
+          "per_sample": {
+            "n": 300,
+            "alarms": 42,
+            "alarm_rate": 0.14,
+            "norm_mean": 0.84,
+            "norm_p95": 1.0735,
+            "norm_max": 1.2114
+          },
+          "per_episode": {
+            "episode_count": 11,
+            "episodes_per_min": 11.037,
+            "episode_dur_mean_s": 0.764,
+            "episode_dur_max_s": 2.6,
+            "first_trigger_s": 0.8
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        }
+      }
+    },
+    "wifi_only": {
+      "STATIC_EMPTY": {
+        "AdaptiveZ_static": {
+          "threshold": 2.3976,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.36,
+            "norm_p95": 0.7253,
+            "norm_max": 1.4191
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 53.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.2319,
+          "per_sample": {
+            "n": 300,
+            "alarms": 3,
+            "alarm_rate": 0.01,
+            "norm_mean": 0.3715,
+            "norm_p95": 0.6808,
+            "norm_max": 1.5294
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 0.3,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 53.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "EWMA": {
+          "threshold": 1.4502,
+          "per_sample": {
+            "n": 300,
+            "alarms": 2,
+            "alarm_rate": 0.0067,
+            "norm_mean": 0.3507,
+            "norm_p95": 0.6454,
+            "norm_max": 1.034
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.4,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 55.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "CUSUM": {
+          "threshold": 5.8661,
+          "per_sample": {
+            "n": 300,
+            "alarms": 1,
+            "alarm_rate": 0.0033,
+            "norm_mean": 0.0882,
+            "norm_p95": 0.8022,
+            "norm_max": 1.0287
+          },
+          "per_episode": {
+            "episode_count": 1,
+            "episodes_per_min": 1.003,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 55.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "PCA": {
+          "threshold": 8.1968,
+          "per_sample": {
+            "n": 300,
+            "alarms": 3,
+            "alarm_rate": 0.01,
+            "norm_mean": 0.1868,
+            "norm_p95": 0.5254,
+            "norm_max": 1.1412
+          },
+          "per_episode": {
+            "episode_count": 3,
+            "episodes_per_min": 3.01,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 15.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.5869,
+          "per_sample": {
+            "n": 300,
+            "alarms": 3,
+            "alarm_rate": 0.01,
+            "norm_mean": 0.6943,
+            "norm_p95": 0.9038,
+            "norm_max": 1.1272
+          },
+          "per_episode": {
+            "episode_count": 3,
+            "episodes_per_min": 3.01,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 53.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        }
+      },
+      "DYNAMIC_MOVEMENT": {
+        "AdaptiveZ_static": {
+          "threshold": 2.3976,
+          "per_sample": {
+            "n": 300,
+            "alarms": 141,
+            "alarm_rate": 0.47,
+            "norm_mean": 3.213,
+            "norm_p95": 16.0133,
+            "norm_max": 35.0536
+          },
+          "per_episode": {
+            "episode_count": 12,
+            "episodes_per_min": 12.04,
+            "episode_dur_mean_s": 2.35,
+            "episode_dur_max_s": 9.2,
+            "first_trigger_s": 0.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.2319,
+          "per_sample": {
+            "n": 300,
+            "alarms": 224,
+            "alarm_rate": 0.7467,
+            "norm_mean": 3.7909,
+            "norm_p95": 13.6407,
+            "norm_max": 33.2469
+          },
+          "per_episode": {
+            "episode_count": 12,
+            "episodes_per_min": 12.04,
+            "episode_dur_mean_s": 3.733,
+            "episode_dur_max_s": 16.8,
+            "first_trigger_s": 0.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "EWMA": {
+          "threshold": 1.4502,
+          "per_sample": {
+            "n": 300,
+            "alarms": 170,
+            "alarm_rate": 0.5667,
+            "norm_mean": 4.7395,
+            "norm_p95": 22.6181,
+            "norm_max": 50.5025
+          },
+          "per_episode": {
+            "episode_count": 7,
+            "episodes_per_min": 7.023,
+            "episode_dur_mean_s": 4.857,
+            "episode_dur_max_s": 10.2,
+            "first_trigger_s": 0.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 5.8661,
+          "per_sample": {
+            "n": 300,
+            "alarms": 277,
+            "alarm_rate": 0.9233,
+            "norm_mean": 13.9268,
+            "norm_p95": 54.6233,
+            "norm_max": 93.7043
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 27.7,
+            "episode_dur_max_s": 31.8,
+            "first_trigger_s": 0.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 8.1968,
+          "per_sample": {
+            "n": 300,
+            "alarms": 171,
+            "alarm_rate": 0.57,
+            "norm_mean": 159.0329,
+            "norm_p95": 352.5324,
+            "norm_max": 4701.082
+          },
+          "per_episode": {
+            "episode_count": 19,
+            "episodes_per_min": 19.063,
+            "episode_dur_mean_s": 1.8,
+            "episode_dur_max_s": 9.8,
+            "first_trigger_s": 0.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.5869,
+          "per_sample": {
+            "n": 300,
+            "alarms": 94,
+            "alarm_rate": 0.3133,
+            "norm_mean": 0.9275,
+            "norm_p95": 1.1475,
+            "norm_max": 1.2602
+          },
+          "per_episode": {
+            "episode_count": 23,
+            "episodes_per_min": 23.077,
+            "episode_dur_mean_s": 0.817,
+            "episode_dur_max_s": 3.0,
+            "first_trigger_s": 0.8
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        }
+      }
+    }
+  },
+  "cusum_persistence_and_recovery": {
+    "wlan0_only": {
+      "order": "STATIC_EMPTY -> DYNAMIC_MOVEMENT",
+      "post_dynamic_recovery": null,
+      "segment_scores": {
+        "STATIC_EMPTY": {
+          "alarm_rate": 0.01,
+          "norm_mean": 0.052,
+          "norm_max": 1.2416
+        },
+        "DYNAMIC_MOVEMENT": {
+          "alarm_rate": 0.9567,
+          "norm_mean": 14.2346,
+          "norm_max": 68.4366
+        }
+      }
+    },
+    "wlan1_only": {
+      "order": "STATIC_EMPTY -> DYNAMIC_MOVEMENT",
+      "post_dynamic_recovery": null,
+      "segment_scores": {
+        "STATIC_EMPTY": {
+          "alarm_rate": 0.0033,
+          "norm_mean": 0.0716,
+          "norm_max": 1.0284
+        },
+        "DYNAMIC_MOVEMENT": {
+          "alarm_rate": 0.4033,
+          "norm_mean": 6.8648,
+          "norm_max": 95.0396
+        }
+      }
+    },
+    "wifi_only": {
+      "order": "STATIC_EMPTY -> DYNAMIC_MOVEMENT",
+      "post_dynamic_recovery": null,
+      "segment_scores": {
+        "STATIC_EMPTY": {
+          "alarm_rate": 0.0033,
+          "norm_mean": 0.0882,
+          "norm_max": 1.0287
+        },
+        "DYNAMIC_MOVEMENT": {
+          "alarm_rate": 0.93,
+          "norm_mean": 15.8734,
+          "norm_max": 96.4131
+        }
+      }
+    }
+  },
+  "independent_static_baseline_fpr": {
+    "baseline_static_train": {
+      "wlan0_only": {
+        "AdaptiveZ_static": {
+          "threshold": 2.6943,
+          "per_sample": {
+            "n": 300,
+            "alarms": 8,
+            "alarm_rate": 0.0267,
+            "norm_mean": 0.6745,
+            "norm_p95": 0.9017,
+            "norm_max": 9.032
+          },
+          "per_episode": {
+            "episode_count": 6,
+            "episodes_per_min": 6.02,
+            "episode_dur_mean_s": 0.267,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 0.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.6485,
+          "per_sample": {
+            "n": 300,
+            "alarms": 7,
+            "alarm_rate": 0.0233,
+            "norm_mean": 0.5941,
+            "norm_p95": 0.8391,
+            "norm_max": 9.1924
+          },
+          "per_episode": {
+            "episode_count": 6,
+            "episodes_per_min": 6.02,
+            "episode_dur_mean_s": 0.233,
+            "episode_dur_max_s": 0.4,
+            "first_trigger_s": 0.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "EWMA": {
+          "threshold": 1.5819,
+          "per_sample": {
+            "n": 300,
+            "alarms": 88,
+            "alarm_rate": 0.2933,
+            "norm_mean": 0.9145,
+            "norm_p95": 1.7059,
+            "norm_max": 3.898
+          },
+          "per_episode": {
+            "episode_count": 12,
+            "episodes_per_min": 12.04,
+            "episode_dur_mean_s": 1.467,
+            "episode_dur_max_s": 6.0,
+            "first_trigger_s": 1.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 6.3584,
+          "per_sample": {
+            "n": 300,
+            "alarms": 151,
+            "alarm_rate": 0.5033,
+            "norm_mean": 1.293,
+            "norm_p95": 3.3245,
+            "norm_max": 5.2975
+          },
+          "per_episode": {
+            "episode_count": 8,
+            "episodes_per_min": 8.027,
+            "episode_dur_mean_s": 3.778,
+            "episode_dur_max_s": 13.222,
+            "first_trigger_s": 1.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 20.025,
+          "per_sample": {
+            "n": 300,
+            "alarms": 57,
+            "alarm_rate": 0.19,
+            "norm_mean": 1.2559,
+            "norm_p95": 1.1187,
+            "norm_max": 61.364
+          },
+          "per_episode": {
+            "episode_count": 19,
+            "episodes_per_min": 19.063,
+            "episode_dur_mean_s": 0.601,
+            "episode_dur_max_s": 1.4,
+            "first_trigger_s": 0.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6735,
+          "per_sample": {
+            "n": 300,
+            "alarms": 0,
+            "alarm_rate": 0.0,
+            "norm_mean": 0.7619,
+            "norm_p95": 0.9089,
+            "norm_max": 0.9532
+          },
+          "per_episode": {
+            "episode_count": 0,
+            "episodes_per_min": 0.0,
+            "episode_dur_mean_s": 0.0,
+            "episode_dur_max_s": 0.0,
+            "first_trigger_s": null
+          },
+          "per_session": {
+            "any_alarm": false,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        }
+      },
+      "wlan1_only": {
+        "AdaptiveZ_static": {
+          "threshold": 2.272,
+          "per_sample": {
+            "n": 300,
+            "alarms": 18,
+            "alarm_rate": 0.06,
+            "norm_mean": 0.5298,
+            "norm_p95": 1.0923,
+            "norm_max": 2.9768
+          },
+          "per_episode": {
+            "episode_count": 5,
+            "episodes_per_min": 5.017,
+            "episode_dur_mean_s": 0.72,
+            "episode_dur_max_s": 2.0,
+            "first_trigger_s": 13.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.213,
+          "per_sample": {
+            "n": 300,
+            "alarms": 18,
+            "alarm_rate": 0.06,
+            "norm_mean": 0.4637,
+            "norm_p95": 1.0558,
+            "norm_max": 3.0957
+          },
+          "per_episode": {
+            "episode_count": 5,
+            "episodes_per_min": 5.017,
+            "episode_dur_mean_s": 0.72,
+            "episode_dur_max_s": 2.0,
+            "first_trigger_s": 13.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "EWMA": {
+          "threshold": 1.7178,
+          "per_sample": {
+            "n": 300,
+            "alarms": 14,
+            "alarm_rate": 0.0467,
+            "norm_mean": 0.5182,
+            "norm_p95": 0.9874,
+            "norm_max": 1.9145
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 1.406,
+            "episode_dur_max_s": 2.211,
+            "first_trigger_s": 15.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "CUSUM": {
+          "threshold": 7.7348,
+          "per_sample": {
+            "n": 300,
+            "alarms": 24,
+            "alarm_rate": 0.08,
+            "norm_mean": 0.2881,
+            "norm_p95": 1.2327,
+            "norm_max": 2.393
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 2.4,
+            "episode_dur_max_s": 3.8,
+            "first_trigger_s": 15.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "PCA": {
+          "threshold": 8.2972,
+          "per_sample": {
+            "n": 300,
+            "alarms": 39,
+            "alarm_rate": 0.13,
+            "norm_mean": 0.5654,
+            "norm_p95": 1.9953,
+            "norm_max": 6.5156
+          },
+          "per_episode": {
+            "episode_count": 13,
+            "episodes_per_min": 13.043,
+            "episode_dur_mean_s": 0.6,
+            "episode_dur_max_s": 2.0,
+            "first_trigger_s": 13.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6292,
+          "per_sample": {
+            "n": 300,
+            "alarms": 4,
+            "alarm_rate": 0.0133,
+            "norm_mean": 0.756,
+            "norm_p95": 0.9424,
+            "norm_max": 1.2109
+          },
+          "per_episode": {
+            "episode_count": 4,
+            "episodes_per_min": 4.013,
+            "episode_dur_mean_s": 0.2,
+            "episode_dur_max_s": 0.2,
+            "first_trigger_s": 14.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        }
+      },
+      "wifi_only": {
+        "AdaptiveZ_static": {
+          "threshold": 2.3976,
+          "per_sample": {
+            "n": 300,
+            "alarms": 17,
+            "alarm_rate": 0.0567,
+            "norm_mean": 0.6685,
+            "norm_p95": 1.0609,
+            "norm_max": 6.8238
+          },
+          "per_episode": {
+            "episode_count": 7,
+            "episodes_per_min": 7.023,
+            "episode_dur_mean_s": 0.486,
+            "episode_dur_max_s": 2.0,
+            "first_trigger_s": 13.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.2319,
+          "per_sample": {
+            "n": 300,
+            "alarms": 13,
+            "alarm_rate": 0.0433,
+            "norm_mean": 0.6255,
+            "norm_p95": 0.9222,
+            "norm_max": 7.3399
+          },
+          "per_episode": {
+            "episode_count": 8,
+            "episodes_per_min": 8.027,
+            "episode_dur_mean_s": 0.325,
+            "episode_dur_max_s": 0.8,
+            "first_trigger_s": 13.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "EWMA": {
+          "threshold": 1.4502,
+          "per_sample": {
+            "n": 300,
+            "alarms": 58,
+            "alarm_rate": 0.1933,
+            "norm_mean": 0.8385,
+            "norm_p95": 1.7103,
+            "norm_max": 2.8628
+          },
+          "per_episode": {
+            "episode_count": 8,
+            "episodes_per_min": 8.027,
+            "episode_dur_mean_s": 1.45,
+            "episode_dur_max_s": 4.8,
+            "first_trigger_s": 7.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 5.8661,
+          "per_sample": {
+            "n": 300,
+            "alarms": 118,
+            "alarm_rate": 0.3933,
+            "norm_mean": 0.9846,
+            "norm_p95": 2.7136,
+            "norm_max": 4.0521
+          },
+          "per_episode": {
+            "episode_count": 4,
+            "episodes_per_min": 4.013,
+            "episode_dur_mean_s": 5.9,
+            "episode_dur_max_s": 10.2,
+            "first_trigger_s": 14.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 8.1968,
+          "per_sample": {
+            "n": 300,
+            "alarms": 89,
+            "alarm_rate": 0.2967,
+            "norm_mean": 1.5586,
+            "norm_p95": 1.6227,
+            "norm_max": 63.4824
+          },
+          "per_episode": {
+            "episode_count": 24,
+            "episodes_per_min": 24.08,
+            "episode_dur_mean_s": 0.742,
+            "episode_dur_max_s": 5.011,
+            "first_trigger_s": 0.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.5869,
+          "per_sample": {
+            "n": 300,
+            "alarms": 5,
+            "alarm_rate": 0.0167,
+            "norm_mean": 0.8203,
+            "norm_p95": 0.9504,
+            "norm_max": 1.154
+          },
+          "per_episode": {
+            "episode_count": 3,
+            "episodes_per_min": 3.01,
+            "episode_dur_mean_s": 0.333,
+            "episode_dur_max_s": 0.6,
+            "first_trigger_s": 14.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": false,
+            "sustained_alarm_ge_10pct": false
+          }
+        }
+      }
+    },
+    "baseline_static_val": {
+      "wlan0_only": {
+        "AdaptiveZ_static": {
+          "threshold": 2.6943,
+          "per_sample": {
+            "n": 300,
+            "alarms": 190,
+            "alarm_rate": 0.6333,
+            "norm_mean": 3.1512,
+            "norm_p95": 7.899,
+            "norm_max": 30.4251
+          },
+          "per_episode": {
+            "episode_count": 12,
+            "episodes_per_min": 12.04,
+            "episode_dur_mean_s": 3.167,
+            "episode_dur_max_s": 11.0,
+            "first_trigger_s": 1.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.6485,
+          "per_sample": {
+            "n": 300,
+            "alarms": 244,
+            "alarm_rate": 0.8133,
+            "norm_mean": 3.0322,
+            "norm_p95": 7.7377,
+            "norm_max": 28.8398
+          },
+          "per_episode": {
+            "episode_count": 7,
+            "episodes_per_min": 7.023,
+            "episode_dur_mean_s": 6.971,
+            "episode_dur_max_s": 23.2,
+            "first_trigger_s": 1.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "EWMA": {
+          "threshold": 1.5819,
+          "per_sample": {
+            "n": 300,
+            "alarms": 232,
+            "alarm_rate": 0.7733,
+            "norm_mean": 4.8842,
+            "norm_p95": 11.2177,
+            "norm_max": 39.9516
+          },
+          "per_episode": {
+            "episode_count": 3,
+            "episodes_per_min": 3.01,
+            "episode_dur_mean_s": 15.467,
+            "episode_dur_max_s": 24.2,
+            "first_trigger_s": 1.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 6.3584,
+          "per_sample": {
+            "n": 300,
+            "alarms": 265,
+            "alarm_rate": 0.8833,
+            "norm_mean": 14.1159,
+            "norm_p95": 40.2026,
+            "norm_max": 69.9538
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 26.5,
+            "episode_dur_max_s": 29.2,
+            "first_trigger_s": 1.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 20.025,
+          "per_sample": {
+            "n": 300,
+            "alarms": 218,
+            "alarm_rate": 0.7267,
+            "norm_mean": 101.5493,
+            "norm_p95": 211.9571,
+            "norm_max": 2940.7481
+          },
+          "per_episode": {
+            "episode_count": 6,
+            "episodes_per_min": 6.02,
+            "episode_dur_mean_s": 7.267,
+            "episode_dur_max_s": 14.6,
+            "first_trigger_s": 1.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6735,
+          "per_sample": {
+            "n": 300,
+            "alarms": 94,
+            "alarm_rate": 0.3133,
+            "norm_mean": 0.8408,
+            "norm_p95": 1.0919,
+            "norm_max": 1.134
+          },
+          "per_episode": {
+            "episode_count": 15,
+            "episodes_per_min": 15.05,
+            "episode_dur_mean_s": 1.253,
+            "episode_dur_max_s": 4.0,
+            "first_trigger_s": 2.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        }
+      },
+      "wlan1_only": {
+        "AdaptiveZ_static": {
+          "threshold": 2.272,
+          "per_sample": {
+            "n": 300,
+            "alarms": 65,
+            "alarm_rate": 0.2167,
+            "norm_mean": 0.8392,
+            "norm_p95": 1.4424,
+            "norm_max": 2.0432
+          },
+          "per_episode": {
+            "episode_count": 22,
+            "episodes_per_min": 22.074,
+            "episode_dur_mean_s": 0.591,
+            "episode_dur_max_s": 2.8,
+            "first_trigger_s": 2.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.213,
+          "per_sample": {
+            "n": 300,
+            "alarms": 24,
+            "alarm_rate": 0.08,
+            "norm_mean": 0.6665,
+            "norm_p95": 1.086,
+            "norm_max": 1.6145
+          },
+          "per_episode": {
+            "episode_count": 11,
+            "episodes_per_min": 11.037,
+            "episode_dur_mean_s": 0.436,
+            "episode_dur_max_s": 1.8,
+            "first_trigger_s": 2.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": false
+          }
+        },
+        "EWMA": {
+          "threshold": 1.7178,
+          "per_sample": {
+            "n": 300,
+            "alarms": 83,
+            "alarm_rate": 0.2767,
+            "norm_mean": 0.8819,
+            "norm_p95": 1.5525,
+            "norm_max": 2.1775
+          },
+          "per_episode": {
+            "episode_count": 12,
+            "episodes_per_min": 12.04,
+            "episode_dur_mean_s": 1.383,
+            "episode_dur_max_s": 3.6,
+            "first_trigger_s": 6.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 7.7348,
+          "per_sample": {
+            "n": 300,
+            "alarms": 169,
+            "alarm_rate": 0.5633,
+            "norm_mean": 1.1883,
+            "norm_p95": 2.4279,
+            "norm_max": 3.3609
+          },
+          "per_episode": {
+            "episode_count": 4,
+            "episodes_per_min": 4.013,
+            "episode_dur_mean_s": 8.45,
+            "episode_dur_max_s": 15.4,
+            "first_trigger_s": 7.0
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 8.2972,
+          "per_sample": {
+            "n": 300,
+            "alarms": 179,
+            "alarm_rate": 0.5967,
+            "norm_mean": 1.9159,
+            "norm_p95": 5.3868,
+            "norm_max": 15.8898
+          },
+          "per_episode": {
+            "episode_count": 23,
+            "episodes_per_min": 23.077,
+            "episode_dur_mean_s": 1.556,
+            "episode_dur_max_s": 4.0,
+            "first_trigger_s": 2.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.6292,
+          "per_sample": {
+            "n": 300,
+            "alarms": 47,
+            "alarm_rate": 0.1567,
+            "norm_mean": 0.8954,
+            "norm_p95": 1.0628,
+            "norm_max": 1.1049
+          },
+          "per_episode": {
+            "episode_count": 20,
+            "episodes_per_min": 20.067,
+            "episode_dur_mean_s": 0.47,
+            "episode_dur_max_s": 2.4,
+            "first_trigger_s": 6.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        }
+      },
+      "wifi_only": {
+        "AdaptiveZ_static": {
+          "threshold": 2.3976,
+          "per_sample": {
+            "n": 300,
+            "alarms": 193,
+            "alarm_rate": 0.6433,
+            "norm_mean": 2.5489,
+            "norm_p95": 6.0005,
+            "norm_max": 22.871
+          },
+          "per_episode": {
+            "episode_count": 11,
+            "episodes_per_min": 11.037,
+            "episode_dur_mean_s": 3.509,
+            "episode_dur_max_s": 11.2,
+            "first_trigger_s": 1.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "AdaptiveZ_rolling": {
+          "threshold": 2.2319,
+          "per_sample": {
+            "n": 300,
+            "alarms": 243,
+            "alarm_rate": 0.81,
+            "norm_mean": 2.5035,
+            "norm_p95": 6.1701,
+            "norm_max": 22.8938
+          },
+          "per_episode": {
+            "episode_count": 9,
+            "episodes_per_min": 9.03,
+            "episode_dur_mean_s": 5.4,
+            "episode_dur_max_s": 23.2,
+            "first_trigger_s": 1.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "EWMA": {
+          "threshold": 1.4502,
+          "per_sample": {
+            "n": 300,
+            "alarms": 245,
+            "alarm_rate": 0.8167,
+            "norm_mean": 3.769,
+            "norm_p95": 8.2174,
+            "norm_max": 29.1543
+          },
+          "per_episode": {
+            "episode_count": 3,
+            "episodes_per_min": 3.01,
+            "episode_dur_mean_s": 16.333,
+            "episode_dur_max_s": 24.6,
+            "first_trigger_s": 1.6
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "CUSUM": {
+          "threshold": 5.8661,
+          "per_sample": {
+            "n": 300,
+            "alarms": 272,
+            "alarm_rate": 0.9067,
+            "norm_mean": 10.3482,
+            "norm_p95": 28.7024,
+            "norm_max": 50.3387
+          },
+          "per_episode": {
+            "episode_count": 2,
+            "episodes_per_min": 2.007,
+            "episode_dur_mean_s": 27.2,
+            "episode_dur_max_s": 31.0,
+            "first_trigger_s": 1.8
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "PCA": {
+          "threshold": 8.1968,
+          "per_sample": {
+            "n": 300,
+            "alarms": 242,
+            "alarm_rate": 0.8067,
+            "norm_mean": 60.1976,
+            "norm_p95": 122.7297,
+            "norm_max": 1780.6312
+          },
+          "per_episode": {
+            "episode_count": 8,
+            "episodes_per_min": 8.027,
+            "episode_dur_mean_s": 6.05,
+            "episode_dur_max_s": 21.8,
+            "first_trigger_s": 1.4
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        },
+        "IsolationForest": {
+          "threshold": 0.5869,
+          "per_sample": {
+            "n": 300,
+            "alarms": 122,
+            "alarm_rate": 0.4067,
+            "norm_mean": 0.9618,
+            "norm_p95": 1.134,
+            "norm_max": 1.2057
+          },
+          "per_episode": {
+            "episode_count": 21,
+            "episodes_per_min": 21.07,
+            "episode_dur_mean_s": 1.162,
+            "episode_dur_max_s": 4.4,
+            "first_trigger_s": 2.2
+          },
+          "per_session": {
+            "any_alarm": true,
+            "sustained_alarm_ge_5pct": true,
+            "sustained_alarm_ge_10pct": true
+          }
+        }
+      }
+    }
+  }
+}

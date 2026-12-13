@@ -1,0 +1,14 @@
+{
+  "name": "controlled_perturbation_protocol_v1",
+  "description": "Repeatable operator-executed protocol with quiet segments and controlled physical events.",
+  "rate_hz": 5.0,
+  "total_duration_s": 90,
+  "segments": [
+    {"start_s": 0, "end_s": 20, "label": "unperturbed", "instruction": "Resta fermo fuori dal percorso radio (baseline pre-evento)."},
+    {"start_s": 20, "end_s": 35, "label": "walk_los", "instruction": "Attraversa lentamente la linea di vista tra ThinkPad X260 e ZTE MF17A / TP-Link."},
+    {"start_s": 35, "end_s": 50, "label": "unperturbed", "instruction": "Torna in posizione statica di riposo."},
+    {"start_s": 50, "end_s": 65, "label": "block_wlan1_antenna", "instruction": "Avvicina la mano/schermo fisico a ~10 cm dall'adattatore USB MT7925U (senza toccare il connettore USB)."},
+    {"start_s": 65, "end_s": 80, "label": "unperturbed", "instruction": "Torna in posizione statica di riposo."},
+    {"start_s": 80, "end_s": 90, "label": "block_webcube", "instruction": "Posizionati o interponi uno schermo davanti allo ZTE MF17A."}
+  ]
+}

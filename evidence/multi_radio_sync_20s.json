@@ -1,0 +1,1713 @@
+{
+  "summary": {
+    "count": 20,
+    "duration_s": 19.007,
+    "stats": {
+      "wlan0_signal_dbm": {
+        "n": 20,
+        "min": -54,
+        "max": -46,
+        "mean": -48.85,
+        "std": 2.197
+      },
+      "wlan0_chain0_dbm": {
+        "n": 20,
+        "min": -54,
+        "max": -49,
+        "mean": -50.5,
+        "std": 1.245
+      },
+      "wlan0_chain1_dbm": {
+        "n": 14,
+        "min": -55,
+        "max": -46,
+        "mean": -48.857,
+        "std": 3.182
+      },
+      "wlan0_chain_imbalance_db": {
+        "n": 14,
+        "min": -5,
+        "max": 5,
+        "mean": -1.357,
+        "std": 3.176
+      },
+      "wlan1_signal_dbm": {
+        "n": 20,
+        "min": -56,
+        "max": -52,
+        "mean": -54.15,
+        "std": 0.963
+      },
+      "wlan1_chain0_dbm": {
+        "n": 20,
+        "min": -57,
+        "max": -53,
+        "mean": -54.75,
+        "std": 0.942
+      },
+      "wlan1_chain1_dbm": {
+        "n": 20,
+        "min": -64,
+        "max": -57,
+        "mean": -60.7,
+        "std": 1.735
+      },
+      "wlan1_chain_imbalance_db": {
+        "n": 20,
+        "min": 3,
+        "max": 9,
+        "mean": 5.95,
+        "std": 1.802
+      },
+      "wlan1_last_ack_signal_dbm": {
+        "n": 20,
+        "min": -60,
+        "max": -49,
+        "mean": -53.9,
+        "std": 3.562
+      },
+      "zte_rssi_dbm": {
+        "n": 20,
+        "min": -79,
+        "max": -77,
+        "mean": -77.55,
+        "std": 0.589
+      },
+      "zte_rscp_dbm": {
+        "n": 20,
+        "min": -76,
+        "max": -75,
+        "mean": -75.05,
+        "std": 0.218
+      },
+      "zte_ecio_db": {
+        "n": 20,
+        "min": 2.5,
+        "max": 3.0,
+        "mean": 2.75,
+        "std": 0.25
+      },
+      "temp_iwlwifi_c": {
+        "n": 20,
+        "min": 37.0,
+        "max": 43.0,
+        "mean": 40.6,
+        "std": 1.715
+      },
+      "temp_mt7925_c": {
+        "n": 20,
+        "min": 43.0,
+        "max": 43.0,
+        "mean": 43.0,
+        "std": 0.0
+      }
+    },
+    "correlations_pearson": {
+      "wlan0_c0_vs_c1": 0.1536,
+      "wlan1_c0_vs_c1": 0.1988,
+      "wlan1_sig_vs_ack": 0.4124,
+      "wlan0_sig_vs_wlan1_sig": 0.3178,
+      "zte_rssi_vs_zte_rscp": 0.5643,
+      "zte_rscp_vs_zte_ecio": -0.2294,
+      "wlan1_sig_vs_zte_rssi": 0.295
+    },
+    "wlan1_survey_delta": {
+      "5955": {
+        "active_ms": 19001,
+        "busy_ms": 1901564,
+        "rx_ms": 10,
+        "tx_ms": 32
+      }
+    }
+  },
+  "samples": [
+    {
+      "idx": 0,
+      "timestamp_utc": "2026-12-12T14:23:29.551064+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 21.31,
+      "zte": {
+        "rssi_dbm": -79,
+        "rscp_dbm": -76,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -48,
+        "chains_dbm": [
+          -53,
+          -48
+        ],
+        "signal_avg_dbm": -46,
+        "chains_avg_dbm": [
+          -51,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -45,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17441,
+        "tx_failed": 0,
+        "rx_drop_misc": 257062,
+        "beacon_rx": 253107,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 9,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -55,
+        "chains_dbm": [
+          -56,
+          -60
+        ],
+        "signal_avg_dbm": -54,
+        "chains_avg_dbm": [
+          -55,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -52,
+        "avg_ack_signal_dbm": -53,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3936351,
+        "rx_duration_us": 639284,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 7,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24600677,
+          "busy_ms": 1095960923,
+          "rx_ms": 40814,
+          "tx_ms": 2878
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 41.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 1,
+      "timestamp_utc": "2026-12-12T14:23:30.551263+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 15.45,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -50,
+        "chains_dbm": [
+          -50,
+          -54
+        ],
+        "signal_avg_dbm": -48,
+        "chains_avg_dbm": [
+          -50,
+          -49
+        ],
+        "beacon_signal_avg_dbm": -48,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17443,
+        "tx_failed": 0,
+        "rx_drop_misc": 257062,
+        "beacon_rx": 253117,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 390.0,
+        "tx_mcs": 9,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -55,
+        "chains_dbm": [
+          -56,
+          -59
+        ],
+        "signal_avg_dbm": -54,
+        "chains_avg_dbm": [
+          -56,
+          -60
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -60,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3937852,
+        "rx_duration_us": 640881,
+        "tx_bitrate_mbps": 468.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 5,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24601685,
+          "busy_ms": 1096063403,
+          "rx_ms": 40814,
+          "tx_ms": 2878
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 38.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 2,
+      "timestamp_utc": "2026-12-12T14:23:31.551438+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 18.55,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -51,
+        "chains_dbm": [
+          -51,
+          -54
+        ],
+        "signal_avg_dbm": -49,
+        "chains_avg_dbm": [
+          -50,
+          -51
+        ],
+        "beacon_signal_avg_dbm": -50,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17445,
+        "tx_failed": 0,
+        "rx_drop_misc": 257062,
+        "beacon_rx": 253127,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 390.0,
+        "tx_mcs": 9,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -55,
+          -60
+        ],
+        "signal_avg_dbm": -54,
+        "chains_avg_dbm": [
+          -55,
+          -60
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -51,
+        "avg_ack_signal_dbm": -53,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3939653,
+        "rx_duration_us": 643277,
+        "tx_bitrate_mbps": 468.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 5,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24602684,
+          "busy_ms": 1096154496,
+          "rx_ms": 40814,
+          "tx_ms": 2879
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 41.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 3,
+      "timestamp_utc": "2026-12-12T14:23:32.551670+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 26.41,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -50,
+        "chains_dbm": [
+          -50,
+          -55
+        ],
+        "signal_avg_dbm": -49,
+        "chains_avg_dbm": [
+          -50,
+          -52
+        ],
+        "beacon_signal_avg_dbm": -53,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17446,
+        "tx_failed": 0,
+        "rx_drop_misc": 257062,
+        "beacon_rx": 253136,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 780.0,
+        "rx_bitrate_mbps": 390.0,
+        "tx_mcs": 8,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -53,
+        "chains_dbm": [
+          -54,
+          -60
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -60
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -49,
+        "avg_ack_signal_dbm": -51,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3942096,
+        "rx_duration_us": 645668,
+        "tx_bitrate_mbps": 468.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 5,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24603694,
+          "busy_ms": 1096256975,
+          "rx_ms": 40815,
+          "tx_ms": 2880
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 38.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 4,
+      "timestamp_utc": "2026-12-12T14:23:33.551803+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 15.13,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -51,
+        "chains_dbm": [
+          -51
+        ],
+        "signal_avg_dbm": -50,
+        "chains_avg_dbm": [
+          -51
+        ],
+        "beacon_signal_avg_dbm": -53,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17446,
+        "tx_failed": 0,
+        "rx_drop_misc": 257063,
+        "beacon_rx": 253146,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 780.0,
+        "rx_bitrate_mbps": 390.0,
+        "tx_mcs": 8,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -55,
+        "chains_dbm": [
+          -55,
+          -62
+        ],
+        "signal_avg_dbm": -54,
+        "chains_avg_dbm": [
+          -54,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -51,
+        "avg_ack_signal_dbm": -51,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3943167,
+        "rx_duration_us": 647113,
+        "tx_bitrate_mbps": 468.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 5,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24604685,
+          "busy_ms": 1096359454,
+          "rx_ms": 40815,
+          "tx_ms": 2881
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 37.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 5,
+      "timestamp_utc": "2026-12-12T14:23:34.551990+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 23.81,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -50,
+        "chains_dbm": [
+          -50,
+          -52
+        ],
+        "signal_avg_dbm": -49,
+        "chains_avg_dbm": [
+          -49,
+          -52
+        ],
+        "beacon_signal_avg_dbm": -52,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17446,
+        "tx_failed": 0,
+        "rx_drop_misc": 257076,
+        "beacon_rx": 253156,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 325.0,
+        "tx_mcs": 9,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -53,
+        "chains_dbm": [
+          -54,
+          -60
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -60
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -50,
+        "avg_ack_signal_dbm": -51,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3945700,
+        "rx_duration_us": 651109,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 7,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24605686,
+          "busy_ms": 1096461934,
+          "rx_ms": 40816,
+          "tx_ms": 2881
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 39.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 6,
+      "timestamp_utc": "2026-12-12T14:23:35.552186+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 22.71,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -54
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -53
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17469,
+        "tx_failed": 0,
+        "rx_drop_misc": 257128,
+        "beacon_rx": 253166,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 650.0,
+        "rx_bitrate_mbps": 390.0,
+        "tx_mcs": 7,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -56,
+        "chains_dbm": [
+          -57,
+          -63
+        ],
+        "signal_avg_dbm": -55,
+        "chains_avg_dbm": [
+          -55,
+          -62
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -53,
+        "avg_ack_signal_dbm": -51,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3947208,
+        "rx_duration_us": 653728,
+        "tx_bitrate_mbps": 526.6,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 6,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24606700,
+          "busy_ms": 1096564413,
+          "rx_ms": 40817,
+          "tx_ms": 2882
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 42.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 7,
+      "timestamp_utc": "2026-12-12T14:23:36.552556+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 20.81,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -50,
+        "chains_dbm": [
+          -50
+        ],
+        "signal_avg_dbm": -50,
+        "chains_avg_dbm": [
+          -50
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17469,
+        "tx_failed": 0,
+        "rx_drop_misc": 257173,
+        "beacon_rx": 253174,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 650.0,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 7,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -55,
+        "chains_dbm": [
+          -55,
+          -64
+        ],
+        "signal_avg_dbm": -55,
+        "chains_avg_dbm": [
+          -55,
+          -63
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -60,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3949311,
+        "rx_duration_us": 655827,
+        "tx_bitrate_mbps": 351.0,
+        "rx_bitrate_mbps": 526.6,
+        "tx_mcs": 4,
+        "rx_mcs": 6,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24607693,
+          "busy_ms": 1096655506,
+          "rx_ms": 40817,
+          "tx_ms": 2883
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 42.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 8,
+      "timestamp_utc": "2026-12-12T14:23:37.552973+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 23.5,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -51,
+        "chains_dbm": [
+          -51
+        ],
+        "signal_avg_dbm": -51,
+        "chains_avg_dbm": [
+          -51
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17469,
+        "tx_failed": 0,
+        "rx_drop_misc": 257222,
+        "beacon_rx": 253184,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 650.0,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 7,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -53,
+        "chains_dbm": [
+          -54,
+          -57
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -59
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -51,
+        "avg_ack_signal_dbm": -53,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3950200,
+        "rx_duration_us": 658225,
+        "tx_bitrate_mbps": 526.6,
+        "rx_bitrate_mbps": 526.6,
+        "tx_mcs": 6,
+        "rx_mcs": 6,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24608694,
+          "busy_ms": 1096757986,
+          "rx_ms": 40818,
+          "tx_ms": 2883
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 42.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 9,
+      "timestamp_utc": "2026-12-12T14:23:38.553331+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 22.59,
+      "zte": {
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -49,
+        "chains_dbm": [
+          -49
+        ],
+        "signal_avg_dbm": -49,
+        "chains_avg_dbm": [
+          -49
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17469,
+        "tx_failed": 0,
+        "rx_drop_misc": 257268,
+        "beacon_rx": 253194,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 650.0,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 7,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -55,
+        "chains_dbm": [
+          -56,
+          -59
+        ],
+        "signal_avg_dbm": -54,
+        "chains_avg_dbm": [
+          -55,
+          -59
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -60,
+        "avg_ack_signal_dbm": -55,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3951228,
+        "rx_duration_us": 660757,
+        "tx_bitrate_mbps": 526.6,
+        "rx_bitrate_mbps": 526.6,
+        "tx_mcs": 6,
+        "rx_mcs": 6,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24609693,
+          "busy_ms": 1096860465,
+          "rx_ms": 40818,
+          "tx_ms": 2883
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 42.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 10,
+      "timestamp_utc": "2026-12-12T14:23:39.553446+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 18.34,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -46,
+        "chains_dbm": [
+          -49,
+          -46
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -47,
+          -48
+        ],
+        "beacon_signal_avg_dbm": -49,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17469,
+        "tx_failed": 0,
+        "rx_drop_misc": 257311,
+        "beacon_rx": 253204,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 9,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -52,
+        "chains_dbm": [
+          -53,
+          -58
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -58
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -50,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3952214,
+        "rx_duration_us": 663555,
+        "tx_bitrate_mbps": 526.6,
+        "rx_bitrate_mbps": 526.6,
+        "tx_mcs": 6,
+        "rx_mcs": 6,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24610692,
+          "busy_ms": 1096962945,
+          "rx_ms": 40819,
+          "tx_ms": 2883
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 42.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 11,
+      "timestamp_utc": "2026-12-12T14:23:40.553607+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 24.87,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -46,
+        "chains_dbm": [
+          -49,
+          -46
+        ],
+        "signal_avg_dbm": -46,
+        "chains_avg_dbm": [
+          -50,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -49,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17472,
+        "tx_failed": 0,
+        "rx_drop_misc": 257311,
+        "beacon_rx": 253214,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 9,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -54,
+          -62
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -53,
+          -60
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -56,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3966980,
+        "rx_duration_us": 666929,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 7,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24611708,
+          "busy_ms": 1097054038,
+          "rx_ms": 40820,
+          "tx_ms": 2891
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 43.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 12,
+      "timestamp_utc": "2026-12-12T14:23:41.553742+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 24.49,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -47,
+        "chains_dbm": [
+          -50,
+          -47
+        ],
+        "signal_avg_dbm": -46,
+        "chains_avg_dbm": [
+          -50,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -49,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17472,
+        "tx_failed": 0,
+        "rx_drop_misc": 257311,
+        "beacon_rx": 253223,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 9,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -55,
+        "chains_dbm": [
+          -55,
+          -62
+        ],
+        "signal_avg_dbm": -54,
+        "chains_avg_dbm": [
+          -54,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -56,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3974182,
+        "rx_duration_us": 670202,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 7,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24612691,
+          "busy_ms": 1097156517,
+          "rx_ms": 40820,
+          "tx_ms": 2892
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 39.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 13,
+      "timestamp_utc": "2026-12-12T14:23:42.553958+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 16.6,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -47,
+        "chains_dbm": [
+          -50,
+          -47
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -50,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -50,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17472,
+        "tx_failed": 0,
+        "rx_drop_misc": 257312,
+        "beacon_rx": 253231,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 9,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -53,
+        "chains_dbm": [
+          -54,
+          -60
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -55,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 3984388,
+        "rx_duration_us": 672994,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 650.0,
+        "tx_mcs": 7,
+        "rx_mcs": 7,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24613680,
+          "busy_ms": 1097258996,
+          "rx_ms": 40821,
+          "tx_ms": 2895
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 41.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 14,
+      "timestamp_utc": "2026-12-12T14:23:43.554082+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 22.51,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -47,
+        "chains_dbm": [
+          -50,
+          -47
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -50,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17472,
+        "tx_failed": 0,
+        "rx_drop_misc": 257313,
+        "beacon_rx": 253239,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 9,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -55,
+          -60
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -60
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -56,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 4002788,
+        "rx_duration_us": 675784,
+        "tx_bitrate_mbps": 526.6,
+        "rx_bitrate_mbps": 780.0,
+        "tx_mcs": 6,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24614696,
+          "busy_ms": 1097361476,
+          "rx_ms": 40821,
+          "tx_ms": 2905
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 40.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 15,
+      "timestamp_utc": "2026-12-12T14:23:44.554176+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 15.85,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -47,
+        "chains_dbm": [
+          -50,
+          -47
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -50,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -50,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17475,
+        "tx_failed": 0,
+        "rx_drop_misc": 257314,
+        "beacon_rx": 253249,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 866.7,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 9,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -54,
+          -62
+        ],
+        "signal_avg_dbm": -54,
+        "chains_avg_dbm": [
+          -54,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -56,
+        "avg_ack_signal_dbm": -54,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 4009151,
+        "rx_duration_us": 677365,
+        "tx_bitrate_mbps": 526.6,
+        "rx_bitrate_mbps": 780.0,
+        "tx_mcs": 6,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24615698,
+          "busy_ms": 1097463955,
+          "rx_ms": 40822,
+          "tx_ms": 2907
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 43.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 16,
+      "timestamp_utc": "2026-12-12T14:23:45.554312+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 16.38,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -47,
+        "chains_dbm": [
+          -50,
+          -47
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -50,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17477,
+        "tx_failed": 0,
+        "rx_drop_misc": 257314,
+        "beacon_rx": 253258,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 780.0,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 8,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -55,
+        "chains_dbm": [
+          -55,
+          -62
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -53,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -50,
+        "avg_ack_signal_dbm": -52,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 4013024,
+        "rx_duration_us": 681068,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 780.0,
+        "tx_mcs": 7,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24616692,
+          "busy_ms": 1097555048,
+          "rx_ms": 40823,
+          "tx_ms": 2907
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 42.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 17,
+      "timestamp_utc": "2026-12-12T14:23:46.554697+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 24.39,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -47,
+        "chains_dbm": [
+          -50,
+          -47
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -50,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17477,
+        "tx_failed": 0,
+        "rx_drop_misc": 257314,
+        "beacon_rx": 253268,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 780.0,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 8,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -54,
+          -63
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -53,
+          -62
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -56,
+        "avg_ack_signal_dbm": -53,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 4015401,
+        "rx_duration_us": 683313,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 780.0,
+        "tx_mcs": 7,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24617694,
+          "busy_ms": 1097657528,
+          "rx_ms": 40823,
+          "tx_ms": 2908
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 39.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 18,
+      "timestamp_utc": "2026-12-12T14:23:47.556092+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 23.42,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -52,
+        "chains_dbm": [
+          -52
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -50
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17478,
+        "tx_failed": 0,
+        "rx_drop_misc": 257314,
+        "beacon_rx": 253278,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 780.0,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 8,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -55,
+          -60
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -56,
+        "avg_ack_signal_dbm": -53,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 4018912,
+        "rx_duration_us": 686871,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 780.0,
+        "tx_mcs": 7,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24618702,
+          "busy_ms": 1097760007,
+          "rx_ms": 40824,
+          "tx_ms": 2909
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 40.0,
+        "mt7925_phy1": 43.0
+      }
+    },
+    {
+      "idx": 19,
+      "timestamp_utc": "2026-12-12T14:23:48.557967+00:00",
+      "zte_ok": true,
+      "zte_latency_ms": 16.2,
+      "zte": {
+        "rssi_dbm": -77,
+        "rscp_dbm": -75,
+        "ecio_db": 2.5,
+        "lte_rsrp_dbm": null,
+        "network_type": "LIMITED_SERVICE_LTE"
+      },
+      "wlan0": {
+        "signal_dbm": -47,
+        "chains_dbm": [
+          -51,
+          -47
+        ],
+        "signal_avg_dbm": -47,
+        "chains_avg_dbm": [
+          -51,
+          -46
+        ],
+        "beacon_signal_avg_dbm": -51,
+        "last_ack_signal_dbm": null,
+        "avg_ack_signal_dbm": null,
+        "tx_retries": 17478,
+        "tx_failed": 0,
+        "rx_drop_misc": 257314,
+        "beacon_rx": 253287,
+        "tx_duration_us": 0,
+        "rx_duration_us": 0,
+        "tx_bitrate_mbps": 780.0,
+        "rx_bitrate_mbps": 433.3,
+        "tx_mcs": 8,
+        "rx_mcs": 9,
+        "tx_nss": 2,
+        "rx_nss": 1
+      },
+      "wlan1": {
+        "signal_dbm": -54,
+        "chains_dbm": [
+          -54,
+          -61
+        ],
+        "signal_avg_dbm": -53,
+        "chains_avg_dbm": [
+          -54,
+          -61
+        ],
+        "beacon_signal_avg_dbm": null,
+        "last_ack_signal_dbm": -50,
+        "avg_ack_signal_dbm": -53,
+        "tx_retries": 0,
+        "tx_failed": 0,
+        "rx_drop_misc": 0,
+        "beacon_rx": null,
+        "tx_duration_us": 4020863,
+        "rx_duration_us": 689245,
+        "tx_bitrate_mbps": 585.0,
+        "rx_bitrate_mbps": 780.0,
+        "tx_mcs": 7,
+        "rx_mcs": 8,
+        "tx_nss": 2,
+        "rx_nss": 2
+      },
+      "wlan1_survey_nonzero": {
+        "5955": {
+          "active_ms": 24619678,
+          "busy_ms": 1097862487,
+          "rx_ms": 40824,
+          "tx_ms": 2910
+        }
+      },
+      "temps_c": {
+        "acpitz": 48.0,
+        "iwlwifi_1": 41.0,
+        "mt7925_phy1": 43.0
+      }
+    }
+  ]
+}

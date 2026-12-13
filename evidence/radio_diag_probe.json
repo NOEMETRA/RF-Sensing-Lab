@@ -1,0 +1,116 @@
+{
+  "samples": [
+    {
+      "rssi": "-80",
+      "rscp": "-75",
+      "lte_rsrp": "",
+      "network_type": "LIMITED_SERVICE_LTE",
+      "modem_main_state": "modem_sim_undetected",
+      "wan_lte_ca": "",
+      "signalbar": "",
+      "mdm_mcc": "",
+      "mdm_mnc": "",
+      "bandWidth": "",
+      "RadioOff": "1",
+      "_ts": "15:04:43"
+    },
+    {
+      "rssi": "-80",
+      "rscp": "-75",
+      "lte_rsrp": "",
+      "network_type": "LIMITED_SERVICE_LTE",
+      "modem_main_state": "modem_sim_undetected",
+      "wan_lte_ca": "",
+      "signalbar": "",
+      "mdm_mcc": "",
+      "mdm_mnc": "",
+      "bandWidth": "",
+      "RadioOff": "1",
+      "_ts": "15:04:44"
+    },
+    {
+      "rssi": "-80",
+      "rscp": "-75",
+      "lte_rsrp": "",
+      "network_type": "LIMITED_SERVICE_LTE",
+      "modem_main_state": "modem_sim_undetected",
+      "wan_lte_ca": "",
+      "signalbar": "",
+      "mdm_mcc": "",
+      "mdm_mnc": "",
+      "bandWidth": "",
+      "RadioOff": "1",
+      "_ts": "15:04:45"
+    },
+    {
+      "rssi": "-80",
+      "rscp": "-76",
+      "lte_rsrp": "",
+      "network_type": "LIMITED_SERVICE_LTE",
+      "modem_main_state": "modem_sim_undetected",
+      "wan_lte_ca": "",
+      "signalbar": "",
+      "mdm_mcc": "",
+      "mdm_mnc": "",
+      "bandWidth": "",
+      "RadioOff": "1",
+      "_ts": "15:04:47"
+    },
+    {
+      "rssi": "-80",
+      "rscp": "-76",
+      "lte_rsrp": "",
+      "network_type": "LIMITED_SERVICE_LTE",
+      "modem_main_state": "modem_sim_undetected",
+      "wan_lte_ca": "",
+      "signalbar": "",
+      "mdm_mcc": "",
+      "mdm_mnc": "",
+      "bandWidth": "",
+      "RadioOff": "1",
+      "_ts": "15:04:48"
+    }
+  ],
+  "non_empty_single": {
+    "ecio": "4.0",
+    "rssi": "-80",
+    "rscp": "-76",
+    "station_list": [
+      {
+        "mac_addr": "28:94:01:C7:9D:24",
+        "hostname": "linux-dac-ThinkPad-X260",
+        "ip_addr": "192.168.1.136",
+        "ssid_index": "1",
+        "time": "315"
+      }
+    ]
+  },
+  "multi_diag": {
+    "lte_rsrq": "",
+    "lte_snr": "",
+    "lte_rssi": "",
+    "lte_sinr": "",
+    "sinr": "",
+    "ecio": "4.0",
+    "cell_id": "",
+    "lte_pci": "",
+    "pci": "",
+    "earfcn": "",
+    "lte_earfcn": "",
+    "wan_active_band": "",
+    "wan_active_channel": "",
+    "lte_band": "",
+    "lte_ca_pcell_band": "",
+    "lte_ca_scell_band": "",
+    "lte_ca_pcell_bandwidth": "",
+    "enodeb_id": "",
+    "tac": "",
+    "lac_code": "",
+    "rrc_status": "",
+    "tx_power": "",
+    "rmcc": "",
+    "rmnc": "",
+    "lte_multi_ca_scell_info": "",
+    "lte_ca_status": ""
+  }
+}

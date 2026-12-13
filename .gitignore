@@ -1,0 +1,12 @@
+# Proprietary ZTE WebUI vendor files (copyrighted)
+webui/
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Temporary / OS files
+*.tmp
+*.log
+.DS_Store

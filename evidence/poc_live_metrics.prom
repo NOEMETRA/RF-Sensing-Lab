@@ -1,0 +1,24 @@
+# HELP mf17a_scrape_success Whether all read-only diagnostic groups succeeded (1=ok, 0=error).
+# TYPE mf17a_scrape_success gauge
+mf17a_scrape_success{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10"} 1
+# HELP mf17a_modem_info Static modem/network state info metric.
+# TYPE mf17a_modem_info gauge
+mf17a_modem_info{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10",network_type="LIMITED_SERVICE_LTE",sim_state="modem_sim_undetected"} 1
+# HELP mf17a_cellular_rssi_dbm Cellular RSSI in dBm reported by MF17A.
+# TYPE mf17a_cellular_rssi_dbm gauge
+mf17a_cellular_rssi_dbm{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10"} -78
+# HELP mf17a_cellular_rscp_dbm Cellular RSCP in dBm reported by MF17A.
+# TYPE mf17a_cellular_rscp_dbm gauge
+mf17a_cellular_rscp_dbm{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10"} -75
+# HELP mf17a_cellular_ecio_db Cellular Ec/Io in dB reported by MF17A.
+# TYPE mf17a_cellular_ecio_db gauge
+mf17a_cellular_ecio_db{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10"} 3.0
+# HELP mf17a_wifi_connected_stations Number of associated Wi-Fi clients.
+# TYPE mf17a_wifi_connected_stations gauge
+mf17a_wifi_connected_stations{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10"} 1
+# HELP mf17a_monthly_tx_bytes_total Cumulative monthly TX bytes counter.
+# TYPE mf17a_monthly_tx_bytes_total counter
+mf17a_monthly_tx_bytes_total{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10"} 7881063274
+# HELP mf17a_monthly_rx_bytes_total Cumulative monthly RX bytes counter.
+# TYPE mf17a_monthly_rx_bytes_total counter
+mf17a_monthly_rx_bytes_total{model="MF17A",firmware="BD_WINDTREITMF17AV1.0.0B10"} 98589244359

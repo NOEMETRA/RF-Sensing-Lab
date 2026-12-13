@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-12T14:05:46.893588+00:00",
+  "target": {
+    "host": "192.168.1.2",
+    "port": 80,
+    "source_ip": "192.168.1.136"
+  },
+  "device": {
+    "ok": true,
+    "error": null,
+    "latency_ms": 37.01,
+    "is_mf17a": true,
+    "model_name": "MF17A",
+    "hardware_version": "MF17A-1.0.0",
+    "firmware_version": "BD_WINDTREITMF17AV1.0.0B10",
+    "webui_version": "WEB_WINDTREITMF17AV1.0.0B09",
+    "imei_masked": "86962204******0",
+    "bssid": "b4:1c:30:b1:d4:2d",
+    "ssid": "WebCube-D42D",
+    "lan_ipaddr": "192.168.1.2",
+    "lan_netmask": "255.255.255.0",
+    "local_domain": "web.home",
+    "loginfo": "ok",
+    "user_mode": "NOLOGIN_MODE"
+  },
+  "capabilities": {
+    "populated_params": [
+      "AuthMode",
+      "BSSID",
+      "Channel",
+      "CountryCode",
+      "EncrypType",
+      "HideSSID",
+      "MAX_Access_num",
+      "NoForwarding",
+      "RadioOff",
+      "SSID1",
+      "WirelessMode",
+      "ap_station_mode",
+      "date_month",
+      "ecio",
+      "m_ssid_enable",
+      "modem_main_state",
+      "monthly_rx_bytes",
+      "monthly_time",
+      "monthly_tx_bytes",
+      "net_select",
+      "net_select_mode",
+      "network_type",
+      "ppp_status",
+      "roam_setting_option",
+      "rscp",
+      "rssi",
+      "scan_finish",
+      "sta_ip_status",
+      "station_list",
+      "wifi_11n_cap",
+      "wifi_band",
+      "wifi_coverage",
+      "wifi_sta_connection"
+    ],
+    "empty_params": [
+      "bandWidth",
+      "lte_rsrp",
+      "mdm_mcc",
+      "mdm_mnc",
+      "network_provider",
+      "realtime_rx_bytes",
+      "realtime_rx_thrpt",
+      "realtime_time",
+      "realtime_tx_bytes",
+      "realtime_tx_thrpt",
+      "signalbar",
+      "wan_lte_ca"
+    ],
+    "missing_params": [],
+    "errors": []
+  },
+  "samples": [
+    {
+      "timestamp_utc": "2026-12-12T14:05:44.595091+00:00",
+      "ok": true,
+      "errors": [],
+      "latencies_ms": {
+        "cellular": 54.96,
+        "wifi": 29.98,
+        "counters": 18.31,
+        "station_list": 14.9
+      },
+      "cellular": {
+        "modem_main_state": "modem_sim_undetected",
+        "network_type": "LIMITED_SERVICE_LTE",
+        "ppp_status": "ppp_disconnected",
+        "radio_off_flag": 1,
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "signalbar": null,
+        "wan_lte_ca": null,
+        "bandwidth": null,
+        "mcc": null,
+        "mnc": null,
+        "network_provider": null,
+        "net_select": "WCDMA_AND_LTE",
+        "net_select_mode": "auto_select"
+      },
+      "wifi": {
+        "ssid": "WebCube-D42D",
+        "bssid": "b4:1c:30:b1:d4:2d",
+        "band_code": "a",
+        "band_label": "5GHz",
+        "wireless_mode_code": "6",
+        "wireless_mode_label": "802.11 a/n/ac",
+        "bandwidth_code": "4",
+        "bandwidth_label": "20/40/80MHz",
+        "channel_config": "0",
+        "country_code": "IT",
+        "ap_isolation": 0,
+        "hide_ssid": 0,
+        "auth_mode": "WPA2PSK",
+        "encrypt_type": "CCMP",
+        "max_stations": 20,
+        "multi_ssid_enabled": 0,
+        "wifi_coverage": "long_mode",
+        "extender_enabled": 0,
+        "extender_status": "disconnect",
+        "extender_scan_finish": 1,
+        "connected_station_count": 1,
+        "connected_stations": [
+          {
+            "mac": "28:94:01:C7:9D:24",
+            "hostname": "linux-dac-ThinkPad-X260",
+            "ip": "192.168.1.136",
+            "ssid_index": "1",
+            "connected_seconds": 370
+          }
+        ]
+      },
+      "counters": {
+        "monthly_tx_bytes": 7881063274,
+        "monthly_rx_bytes": 98589244359,
+        "monthly_time_seconds": 825019,
+        "date_month": "20270101"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T14:05:45.713902+00:00",
+      "ok": true,
+      "errors": [],
+      "latencies_ms": {
+        "cellular": 32.03,
+        "wifi": 22.73,
+        "counters": 18.07,
+        "station_list": 15.75
+      },
+      "cellular": {
+        "modem_main_state": "modem_sim_undetected",
+        "network_type": "LIMITED_SERVICE_LTE",
+        "ppp_status": "ppp_disconnected",
+        "radio_off_flag": 1,
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "signalbar": null,
+        "wan_lte_ca": null,
+        "bandwidth": null,
+        "mcc": null,
+        "mnc": null,
+        "network_provider": null,
+        "net_select": "WCDMA_AND_LTE",
+        "net_select_mode": "auto_select"
+      },
+      "wifi": {
+        "ssid": "WebCube-D42D",
+        "bssid": "b4:1c:30:b1:d4:2d",
+        "band_code": "a",
+        "band_label": "5GHz",
+        "wireless_mode_code": "6",
+        "wireless_mode_label": "802.11 a/n/ac",
+        "bandwidth_code": "4",
+        "bandwidth_label": "20/40/80MHz",
+        "channel_config": "0",
+        "country_code": "IT",
+        "ap_isolation": 0,
+        "hide_ssid": 0,
+        "auth_mode": "WPA2PSK",
+        "encrypt_type": "CCMP",
+        "max_stations": 20,
+        "multi_ssid_enabled": 0,
+        "wifi_coverage": "long_mode",
+        "extender_enabled": 0,
+        "extender_status": "disconnect",
+        "extender_scan_finish": 1,
+        "connected_station_count": 1,
+        "connected_stations": [
+          {
+            "mac": "28:94:01:C7:9D:24",
+            "hostname": "linux-dac-ThinkPad-X260",
+            "ip": "192.168.1.136",
+            "ssid_index": "1",
+            "connected_seconds": 370
+          }
+        ]
+      },
+      "counters": {
+        "monthly_tx_bytes": 7881063274,
+        "monthly_rx_bytes": 98589244359,
+        "monthly_time_seconds": 825019,
+        "date_month": "20270101"
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-12T14:05:46.804305+00:00",
+      "ok": true,
+      "errors": [],
+      "latencies_ms": {
+        "cellular": 26.98,
+        "wifi": 21.58,
+        "counters": 22.37,
+        "station_list": 16.57
+      },
+      "cellular": {
+        "modem_main_state": "modem_sim_undetected",
+        "network_type": "LIMITED_SERVICE_LTE",
+        "ppp_status": "ppp_disconnected",
+        "radio_off_flag": 1,
+        "rssi_dbm": -78,
+        "rscp_dbm": -75,
+        "ecio_db": 3.0,
+        "lte_rsrp_dbm": null,
+        "signalbar": null,
+        "wan_lte_ca": null,
+        "bandwidth": null,
+        "mcc": null,
+        "mnc": null,
+        "network_provider": null,
+        "net_select": "WCDMA_AND_LTE",
+        "net_select_mode": "auto_select"
+      },
+      "wifi": {
+        "ssid": "WebCube-D42D",
+        "bssid": "b4:1c:30:b1:d4:2d",
+        "band_code": "a",
+        "band_label": "5GHz",
+        "wireless_mode_code": "6",
+        "wireless_mode_label": "802.11 a/n/ac",
+        "bandwidth_code": "4",
+        "bandwidth_label": "20/40/80MHz",
+        "channel_config": "0",
+        "country_code": "IT",
+        "ap_isolation": 0,
+        "hide_ssid": 0,
+        "auth_mode": "WPA2PSK",
+        "encrypt_type": "CCMP",
+        "max_stations": 20,
+        "multi_ssid_enabled": 0,
+        "wifi_coverage": "long_mode",
+        "extender_enabled": 0,
+        "extender_status": "disconnect",
+        "extender_scan_finish": 1,
+        "connected_station_count": 1,
+        "connected_stations": [
+          {
+            "mac": "28:94:01:C7:9D:24",
+            "hostname": "linux-dac-ThinkPad-X260",
+            "ip": "192.168.1.136",
+            "ssid_index": "1",
+            "connected_seconds": 375
+          }
+        ]
+      },
+      "counters": {
+        "monthly_tx_bytes": 7881063274,
+        "monthly_rx_bytes": 98589244359,
+        "monthly_time_seconds": 825019,
+        "date_month": "20270101"
+      }
+    }
+  ]
+}

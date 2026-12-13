@@ -1,0 +1,11 @@
+{
+  "name": "independent_holdout_validation_v1",
+  "purpose": "Independent blind holdout evaluation for DualTimescaleAdaptiveEngine vs original benchmark detectors. Never used during development or parameter selection.",
+  "calibration_reference": "evidence/campaigns/run1/static_empty.json",
+  "output_root": "evidence/holdout",
+  "recommended_campaigns": [
+    {"holdout_id": "holdout_abc_1", "order": "ABC", "notes": "Independent session separated by time from run1..run3"},
+    {"holdout_id": "holdout_cba_1", "order": "CBA", "notes": "Reverse order control on independent session"},
+    {"holdout_id": "holdout_drift_static_1", "order": "A_only", "duration_s": 180, "notes": "3-minute unperturbed static drift stress test"}
+  ]
+}

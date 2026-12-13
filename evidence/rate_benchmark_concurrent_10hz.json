@@ -1,0 +1,57 @@
+{
+  "polls": 60,
+  "duration_s": 5.913,
+  "achieved_hz": 10.15,
+  "fields": {
+    "w0_sig": {
+      "changes": 15,
+      "effective_hz": 2.537,
+      "median_dt_s": 0.1504
+    },
+    "w0_c0": {
+      "changes": 15,
+      "effective_hz": 2.537,
+      "median_dt_s": 0.1504
+    },
+    "w0_brx": {
+      "changes": 56,
+      "effective_hz": 9.47,
+      "median_dt_s": 0.1002
+    },
+    "w1_sig": {
+      "changes": 33,
+      "effective_hz": 5.581,
+      "median_dt_s": 0.1003
+    },
+    "w1_c0": {
+      "changes": 28,
+      "effective_hz": 4.735,
+      "median_dt_s": 0.1002
+    },
+    "w1_c1": {
+      "changes": 40,
+      "effective_hz": 6.764,
+      "median_dt_s": 0.1002
+    },
+    "w1_ack": {
+      "changes": 41,
+      "effective_hz": 6.933,
+      "median_dt_s": 0.1002
+    },
+    "w1_txd": {
+      "changes": 59,
+      "effective_hz": 9.977,
+      "median_dt_s": 0.1002
+    },
+    "w1_rxd": {
+      "changes": 59,
+      "effective_hz": 9.977,
+      "median_dt_s": 0.1002
+    },
+    "z_rssi": {
+      "changes": 0,
+      "effective_hz": 0.0,
+      "median_dt_s": null
+    }
+  }
+}
